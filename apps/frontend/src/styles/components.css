@@ -2316,7 +2316,7 @@
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background: #030e19;
+  background: #020810;
 }
 
 .ocean-world-canvas {
@@ -2324,18 +2324,32 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 340vh;
+  height: 420vh;
   will-change: transform;
   background: linear-gradient(
     180deg,
-    #135d70 0%,
-    #0e495c 10%,
-    #0b394d 22%,
-    #08293d 38%,
-    #061c2e 55%,
-    #041220 74%,
-    #020912 92%,
-    #06111c 100%
+    #18778f 0%,
+    #135d73 9%,
+    #0e475c 19%,
+    #0a3448 31%,
+    #072336 45%,
+    #041524 61%,
+    #020c17 77%,
+    #01060d 91%,
+    #061019 100%
+  );
+}
+
+.abyss-darkness-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 85% 75% at 50% 45%,
+    hsla(215, 70%, 2%, 0.18) 0%,
+    hsla(215, 75%, 2%, 0.72) 68%,
+    hsla(215, 85%, 1%, 0.94) 100%
   );
 }
 
@@ -2367,12 +2381,12 @@
   top: 26px;
   left: 0;
   right: 0;
-  height: 24%;
-  opacity: 0.24;
+  height: 22%;
+  opacity: 0.3;
   background: repeating-linear-gradient(
     108deg,
     transparent 0 7%,
-    hsla(176, 82%, 68%, 0.4) 7% 11%,
+    hsla(176, 86%, 72%, 0.45) 7% 11%,
     transparent 11% 22%
   );
   mask-image: linear-gradient(180deg, black 0%, transparent 100%);
@@ -2386,17 +2400,17 @@
   top: 26px;
   bottom: 0;
   width: 110px;
-  opacity: 0.45;
+  opacity: 0.5;
 }
 
 .world-reef-left {
   left: 0;
-  background: linear-gradient(90deg, #020a13 0%, transparent 100%);
+  background: linear-gradient(90deg, #020810 0%, transparent 100%);
 }
 
 .world-reef-right {
   right: 0;
-  background: linear-gradient(270deg, #020a13 0%, transparent 100%);
+  background: linear-gradient(270deg, #020810 0%, transparent 100%);
 }
 
 .world-krillion-floor {
@@ -2404,11 +2418,11 @@
   bottom: 0;
   left: 0;
   right: 0;
-  height: 9%;
+  height: 10%;
   background: radial-gradient(
-    ellipse 70% 80% at 50% 100%,
-    hsla(40, 92%, 52%, 0.22),
-    transparent 75%
+    ellipse 72% 85% at 50% 100%,
+    hsla(40, 94%, 52%, 0.28),
+    transparent 74%
   );
 }
 
@@ -2416,8 +2430,8 @@
   position: absolute;
   display: inline-flex;
   align-items: center;
-  opacity: 0.88;
-  filter: drop-shadow(0 8px 16px hsla(215, 80%, 2%, 0.55));
+  opacity: 0.9;
+  filter: drop-shadow(0 8px 18px hsla(215, 85%, 2%, 0.65));
 }
 
 .world-plankton-layer {
@@ -2445,31 +2459,53 @@
 .screen-bubbles-layer {
   position: fixed;
   inset: 0;
+  z-index: 3;
   pointer-events: none;
 }
 
-/* Left-Edge Full-Height 0m - 7000m Depth Ruler on Desktop */
+/* Left-Edge Full-Height 0m - 7000m Depth Ruler (Desktop + Slim Mobile Rail!) */
 .viewport-depth-ruler {
   position: fixed;
-  top: 88px;
-  bottom: 32px;
+  top: 86px;
+  bottom: 28px;
   left: 20px;
-  z-index: 3;
+  z-index: 4;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding-left: 14px;
 }
 
-/* Live Swimming Pixel Diver in Left Ocean Lane on Desktop */
+.ruler-label-short {
+  display: none;
+}
+
+/* Live Swimming Pixel Diver in Left Ocean Lane (Desktop + Mobile!) */
 .viewport-diver-anchor {
   position: fixed;
   left: 148px;
   transform: translate(-50%, -50%);
-  z-index: 4;
+  z-index: 5;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.diver-headlamp-glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-38%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    hsla(176, 86%, 64%, 0.28) 0%,
+    hsla(42, 92%, 62%, 0.12) 38%,
+    transparent 72%
+  );
 }
 
 .diver-depth-tag {
@@ -2509,19 +2545,37 @@
   50% { transform: translateX(-34px) translateY(-10px); }
 }
 
+.turtle-glide {
+  animation: turtleDrift 11s ease-in-out infinite;
+}
+
+@keyframes turtleDrift {
+  0%, 100% { transform: translateX(0) translateY(0) rotate(-2deg); }
+  50% { transform: translateX(-28px) translateY(-10px) rotate(3deg); }
+}
+
+.ship-sway {
+  animation: shipFloat 8s ease-in-out infinite;
+}
+
+@keyframes shipFloat {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(-1.5deg) translateY(-4px); }
+}
+
 /* Floating Translucent Pixel Game Cards over Full Ocean */
 .ocean-floating-card {
   background: linear-gradient(
     180deg,
-    hsla(213, 46%, 11%, 0.88),
-    hsla(214, 48%, 8%, 0.92)
+    hsla(213, 46%, 11%, 0.86),
+    hsla(214, 48%, 8%, 0.9)
   );
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
 
 .panel {
-  background: hsla(212, 40%, 11%, 0.86);
+  background: hsla(212, 40%, 11%, 0.85);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 }
@@ -2531,70 +2585,84 @@
   flex-direction: column;
 }
 
-.desktop-only-badge {
-  display: inline-flex;
-}
-
-/* Compact Mobile Diver Strip (shown <= 980px when left ocean lane collapses) */
-.mobile-diver-strip {
-  display: none;
-}
-
+/* Live Slim Vertical Diver + Depth Rail on Tablet & Mobile Phones! */
 @media (max-width: 980px) {
-  .viewport-depth-ruler,
-  .viewport-diver-anchor,
-  .desktop-only-badge {
+  .viewport-depth-ruler {
+    top: 78px;
+    bottom: 22px;
+    left: 6px;
+    padding-left: 10px;
+  }
+
+  .ruler-rail {
+    width: 4px;
+  }
+
+  .ruler-dash {
+    width: 5px;
+  }
+
+  .ruler-label-full {
     display: none;
   }
 
-  .mobile-diver-strip {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 8px 14px;
-    margin-bottom: 12px;
-    border-radius: var(--radius-md);
-    background: hsla(213, 48%, 9%, 0.78);
-    border: 1.5px solid hsla(172, 72%, 44%, 0.3);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
+  .ruler-label-short {
+    display: inline;
+    font-size: 0.56rem;
   }
 
-  .mobile-diver-sprite {
-    display: inline-flex;
-    align-items: center;
-    flex-shrink: 0;
+  .viewport-diver-anchor {
+    left: 34px;
   }
 
-  .mobile-diver-meta {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+  .diver-group {
+    transform: scale(0.56);
+    transform-origin: center;
   }
 
-  .mobile-diver-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
+  .diver-bubbles {
+    width: 46px;
+    height: 30px;
+    margin-bottom: -16px;
   }
 
-  .trivia-notes-inline {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
+  .diver-depth-tag {
+    margin-top: -12px;
+    padding: 2px 5px;
+    font-size: 0.54rem;
+    border-radius: 5px;
   }
 
-  .mobile-trivia-sub {
-    font-size: 0.78rem;
-    color: var(--ink-secondary);
+  .diver-headlamp-glow {
+    width: 145px;
+    height: 145px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell.is-ocean-stage {
+    padding: 0 10px calc(36px + env(safe-area-inset-bottom, 0px)) 60px;
+  }
+
+  .viewport-depth-ruler {
+    top: 72px;
+    left: 4px;
+    padding-left: 8px;
+  }
+
+  .viewport-diver-anchor {
+    left: 30px;
+  }
+
+  .diver-group {
+    transform: scale(0.52);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .whale-glide,
+  .turtle-glide,
+  .ship-sway,
   .floating-music-note,
   .px-sparkle {
     animation: none !important;

@@ -69,6 +69,34 @@ describe('KrillionEngine', () => {
     expect(finalMiss.accepted).toBe(false);
     expect(finalMiss.catchReveal).toBeDefined();
   });
+
+  it('never generates album questions for papas or ambos pools, but includes them for leo', () => {
+    const papasSet = generateKrillionRoundSet(
+      MOCK_ARTISTS,
+      MOCK_ARTISTS,
+      { pool: 'papas', decade: 'all', genre: 'all' },
+      'seed-papas',
+      7
+    );
+    const ambosSet = generateKrillionRoundSet(
+      MOCK_ARTISTS,
+      MOCK_ARTISTS,
+      { pool: 'ambos', decade: 'all', genre: 'all' },
+      'seed-ambos',
+      7
+    );
+    const leoSet = generateKrillionRoundSet(
+      MOCK_ARTISTS,
+      MOCK_ARTISTS,
+      { pool: 'leo', decade: 'all', genre: 'all' },
+      'seed-leo',
+      7
+    );
+
+    expect(papasSet.some((q) => q.category === 'artist_albums')).toBe(false);
+    expect(ambosSet.some((q) => q.category === 'artist_albums')).toBe(false);
+    expect(leoSet.some((q) => q.category === 'artist_albums')).toBe(true);
+  });
 });
 
 describe('TriviaEngine', () => {
@@ -83,5 +111,34 @@ describe('TriviaEngine', () => {
     expect(evaluateTriviaAnswer(q, q.correctAnswer, 5).points).toBe(70);
     expect(evaluateTriviaAnswer(q, q.correctAnswer, 10).points).toBe(40);
     expect(evaluateTriviaAnswer(q, 'respuesta equivocada', 3).points).toBe(0);
+  });
+
+  it('never generates album-based trivia questions for papas or ambos pools', () => {
+    const albumTypes = new Set(['track_album', 'album_year', 'blurred_cover']);
+    const papasTrivia = generateTriviaRoundSet(
+      MOCK_ARTISTS,
+      { pool: 'papas', decade: 'all', genre: 'all' },
+      'tr-papas',
+      7,
+      false
+    );
+    const ambosTrivia = generateTriviaRoundSet(
+      MOCK_ARTISTS,
+      { pool: 'ambos', decade: 'all', genre: 'all' },
+      'tr-ambos',
+      7,
+      false
+    );
+    const leoTrivia = generateTriviaRoundSet(
+      MOCK_ARTISTS,
+      { pool: 'leo', decade: 'all', genre: 'all' },
+      'tr-leo',
+      7,
+      false
+    );
+
+    expect(papasTrivia.some((q) => albumTypes.has(q.type))).toBe(false);
+    expect(ambosTrivia.some((q) => albumTypes.has(q.type))).toBe(false);
+    expect(leoTrivia.some((q) => albumTypes.has(q.type))).toBe(true);
   });
 });

@@ -8,14 +8,8 @@ import {
   type StartGameResponse,
   type SubmitKrillionAnswerResponse,
 } from '@musickrillion/shared';
-import {
-  BuddyMiniSprite,
-  getOceanZoneLabel,
-} from '../../components/FullOceanBackdrop';
-import {
-  PixelDiverSprite,
-  PixelKrillCoinSprite,
-} from '../../components/PixelSprites';
+import { getOceanZoneLabel } from '../../components/FullOceanBackdrop';
+import { PixelKrillCoinSprite } from '../../components/PixelSprites';
 import { RarityBadge } from '../../components/RarityBadge';
 import { VerticalTimerBar } from '../../components/VerticalTimerBar';
 import { useCountdown } from '../../hooks/useCountdown';
@@ -41,7 +35,6 @@ interface KrillionGameViewProps {
 
 export function KrillionGameView({
   session,
-  selectedBuddy,
   onDiveProgress,
   onFinish,
 }: KrillionGameViewProps) {
@@ -62,8 +55,6 @@ export function KrillionGameView({
 
   const totalPoints = records.reduce((s, r) => s + r.result.points, 0);
   const totalDepth = records.reduce((s, r) => s + r.result.depthMeters, 0);
-  const maxDepth = session.maxPoints * 10;
-  const depthPct = maxDepth > 0 ? Math.min(100, (totalDepth / maxDepth) * 100) : 0;
 
   const roundOutcomes: Array<'pending' | RarityTierId> = questions.map((_, idx) => {
     const rec = records[idx];
@@ -118,7 +109,6 @@ export function KrillionGameView({
           setRecords(nextRecords);
           playRarityFanfare(res.tier);
 
-          // Drive the full-screen ocean camera & diver smoothly deeper!
           const nextDepth = nextRecords.reduce((s, r) => s + r.result.depthMeters, 0);
           onDiveProgress(
             nextDepth,
@@ -196,36 +186,19 @@ export function KrillionGameView({
 
   return (
     <main className="ocean-play-stage">
-      {/* Compact floating diver + depth readout visible on mobile/tablet where left lane collapses */}
-      <div className="mobile-diver-strip" aria-label={`Profundidad ${totalDepth} metros`}>
-        <div className="mobile-diver-sprite bob-diver">
-          <PixelDiverSprite size={52} />
-          <BuddyMiniSprite buddy={selectedBuddy} size={26} />
-        </div>
-        <div className="mobile-diver-meta">
-          <div className="mobile-diver-top">
-            <span className="ocean-depth-meters">{totalDepth.toLocaleString('es-MX')} m</span>
-            <span className="ocean-depth-zone">{getOceanZoneLabel(totalDepth)}</span>
-          </div>
-          <div className="depth-bar-track">
-            <div className="depth-bar-fill" style={{ width: `${Math.max(3, depthPct)}%` }} />
-          </div>
-        </div>
-      </div>
-
       <div className="game-hud">
         <div className="hud-pills">
           <span className="hud-badge is-teal pixel-font">
             <Waves size={14} />
-            {session.isDaily ? 'DIARIO KRILLION' : 'KRILLION'}
+            {session.isDaily ? 'DIARIO' : 'KRILLION'}
           </span>
           <span className="hud-badge pixel-font">
-            RONDA {roundIdx + 1}/{questions.length}
+            {roundIdx + 1}/{questions.length}
           </span>
           <span className="hud-badge is-amber pixel-font">{totalPoints} PTS</span>
         </div>
-        <span className="hud-badge is-teal pixel-font desktop-only-badge">
-          {totalDepth.toLocaleString('es-MX')} M · {getOceanZoneLabel(totalDepth)}
+        <span className="hud-badge is-teal pixel-font">
+          {totalDepth.toLocaleString('es-MX')}M · {getOceanZoneLabel(totalDepth)}
         </span>
       </div>
 

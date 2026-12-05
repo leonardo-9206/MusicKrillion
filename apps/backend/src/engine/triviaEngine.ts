@@ -333,17 +333,29 @@ export function generateTriviaRoundSet(
   const topSlice = sortedByFans.slice(0, Math.max(45, Math.ceil(sortedByFans.length * 0.75)));
   const shuffledArtists = rng.shuffle(topSlice);
 
+  const allowAlbums = filters.pool === 'leo';
+
   const plan: TriviaQuestionType[] = audioOnly
     ? Array.from({ length: roundsCount }, () => 'audio_guess')
-    : [
-        'audio_guess',
-        'track_artist',
-        'audio_guess',
-        'track_album',
-        'blurred_cover',
-        'album_year',
-        'audio_guess',
-      ];
+    : allowAlbums
+      ? [
+          'audio_guess',
+          'track_artist',
+          'audio_guess',
+          'track_album',
+          'blurred_cover',
+          'album_year',
+          'audio_guess',
+        ]
+      : [
+          'audio_guess',
+          'track_artist',
+          'audio_guess',
+          'track_artist',
+          'audio_guess',
+          'track_artist',
+          'audio_guess',
+        ];
 
   const usedArtistIds = new Set<string>();
   const questions: InternalTriviaQuestion[] = [];

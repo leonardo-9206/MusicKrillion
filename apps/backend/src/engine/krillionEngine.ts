@@ -283,30 +283,42 @@ export function generateKrillionRoundSet(
   const usedIds = new Set<string>();
   const questions: InternalKrillionQuestion[] = [];
 
-  // Target a fun, varied 7-round mix:
-  // 2-3 artist_tracks, 1-2 artist_albums, 1 genre_artists, 1 decade_artists, 1 artist_collabs (or crossover when pool==='ambos')
+  const allowAlbums = filters.pool === 'leo';
+
+  // Target a fun, varied 7-round mix (no album questions for 'papas' or 'ambos')
   const plan: KrillionCategory[] =
     filters.pool === 'ambos' && filters.genre === 'all' && filters.decade === 'all'
       ? [
           'artist_tracks',
           'genre_artists',
-          'artist_albums',
-          'decade_artists',
           'artist_tracks',
+          'decade_artists',
           'artist_collabs',
+          'artist_tracks',
           'crossover_artists',
         ]
-      : [
-          'artist_tracks',
-          'artist_albums',
-          'genre_artists',
-          'artist_tracks',
-          'decade_artists',
-          'artist_collabs',
-          'artist_tracks',
-        ];
+      : allowAlbums
+        ? [
+            'artist_tracks',
+            'artist_albums',
+            'genre_artists',
+            'artist_tracks',
+            'decade_artists',
+            'artist_collabs',
+            'artist_tracks',
+          ]
+        : [
+            'artist_tracks',
+            'genre_artists',
+            'artist_tracks',
+            'decade_artists',
+            'artist_collabs',
+            'artist_tracks',
+            'genre_artists',
+          ];
 
   const tryBuildByCategory = (cat: KrillionCategory, idx: number): InternalKrillionQuestion | null => {
+    if (cat === 'artist_albums' && !allowAlbums) return null;
     if (cat === 'artist_tracks') {
       const artist = richTrackArtists.find((a) => !usedArtistIds.has(a.id));
       if (!artist) return null;
@@ -352,13 +364,9 @@ export function generateKrillionRoundSet(
 
     if (!q) {
       // Fallback order
-      const fallbacks: KrillionCategory[] = [
-        'artist_tracks',
-        'artist_albums',
-        'genre_artists',
-        'decade_artists',
-        'artist_collabs',
-      ];
+      const fallbacks: KrillionCategory[] = allowAlbums
+        ? ['artist_tracks', 'artist_albums', 'genre_artists', 'decade_artists', 'artist_collabs']
+        : ['artist_tracks', 'genre_artists', 'decade_artists', 'artist_collabs'];
       for (const fb of fallbacks) {
         q = tryBuildByCategory(fb, questions.length);
         if (q) break;

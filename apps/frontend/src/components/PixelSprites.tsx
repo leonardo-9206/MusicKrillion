@@ -402,3 +402,157 @@ export function PixelMusicNoteSprite({
     </svg>
   );
 }
+
+export function PixelSeaTurtleSprite({ size = 56, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.65)}
+      viewBox="0 0 20 13"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Head */}
+      <rect x="15" y="4" width="4" height="3" fill="#2dd4bf" />
+      <rect x="17" y="5" width="1" height="1" fill="#091624" />
+      {/* Shell */}
+      <rect x="5" y="2" width="9" height="6" fill="#0f766e" />
+      <rect x="6" y="1" width="7" height="1" fill="#14b8a6" />
+      <rect x="7" y="3" width="3" height="2" fill="#2dd4bf" />
+      <rect x="11" y="3" width="2" height="2" fill="#5eead4" opacity="0.7" />
+      <rect x="6" y="6" width="8" height="2" fill="#fbbf24" opacity="0.65" />
+      {/* Flippers */}
+      <rect x="11" y="8" width="3" height="3" fill="#14b8a6" />
+      <rect x="13" y="10" width="2" height="2" fill="#2dd4bf" />
+      <rect x="4" y="7" width="3" height="2" fill="#14b8a6" />
+      <rect x="2" y="6" width="2" height="2" fill="#0d9488" />
+    </svg>
+  );
+}
+
+export function PixelSunkenShipSprite({ size = 180, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.72)}
+      viewBox="0 0 44 32"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Broken Main Mast & Tattered Sail */}
+      <rect x="18" y="3" width="2" height="15" fill="#1b3a4b" />
+      <rect x="11" y="6" width="16" height="2" fill="#1b3a4b" />
+      <rect x="12" y="8" width="6" height="6" fill="#1e4d5c" opacity="0.75" />
+      <rect x="20" y="8" width="5" height="5" fill="#1e4d5c" opacity="0.65" />
+      <rect x="13" y="14" width="3" height="2" fill="#1e4d5c" opacity="0.5" />
+      {/* Broken Rear Mast */}
+      <rect x="31" y="8" width="2" height="10" fill="#153243" />
+      <rect x="27" y="10" width="8" height="1" fill="#153243" />
+      {/* Tilted Wooden Galleon Hull */}
+      <rect x="5" y="17" width="34" height="3" fill="#163042" />
+      <rect x="7" y="20" width="30" height="5" fill="#0f2434" />
+      <rect x="10" y="25" width="24" height="3" fill="#091824" />
+      {/* Stern Castle */}
+      <rect x="30" y="13" width="9" height="5" fill="#1b3a4b" />
+      <rect x="32" y="15" width="2" height="2" fill="#fbbf24" opacity="0.55" />
+      <rect x="35" y="15" width="2" height="2" fill="#fbbf24" opacity="0.45" />
+      {/* Hull Portholes (faint eerie teal/amber glow) */}
+      <rect x="11" y="21" width="2" height="2" fill="#2dd4bf" opacity="0.55" />
+      <rect x="17" y="21" width="2" height="2" fill="#fbbf24" opacity="0.45" />
+      <rect x="23" y="21" width="2" height="2" fill="#2dd4bf" opacity="0.45" />
+      {/* Bowsprit */}
+      <rect x="1" y="15" width="5" height="2" fill="#1b3a4b" />
+      {/* Seaweed & Sand Mound */}
+      <rect x="3" y="28" width="38" height="4" fill="#07131e" />
+      <rect x="8" y="26" width="2" height="3" fill="#0d9488" opacity="0.65" />
+      <rect x="28" y="25" width="2" height="4" fill="#14b8a6" opacity="0.55" />
+    </svg>
+  );
+}
+
+export function PixelGiantSquidSprite({ size = 104, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.85)}
+      viewBox="0 0 28 24"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Mantle & Fins */}
+      <rect x="11" y="1" width="6" height="2" fill="#0f5a6e" />
+      <rect x="9" y="3" width="10" height="3" fill="#147387" />
+      <rect x="11" y="4" width="3" height="2" fill="#2dd4bf" opacity="0.6" />
+      <rect x="10" y="6" width="8" height="6" fill="#0f5a6e" />
+      {/* Glowing Eyes */}
+      <rect x="10" y="10" width="2" height="2" fill="#fef08a" />
+      <rect x="16" y="10" width="2" height="2" fill="#fef08a" />
+      <rect x="11" y="11" width="1" height="1" fill="#081622" />
+      <rect x="16" y="11" width="1" height="1" fill="#081622" />
+      {/* Trailing Tentacles */}
+      <rect x="8" y="12" width="2" height="6" fill="#14b8a6" opacity="0.85" />
+      <rect x="6" y="18" width="2" height="4" fill="#2dd4bf" opacity="0.65" />
+      <rect x="11" y="12" width="2" height="8" fill="#0d9488" />
+      <rect x="12" y="20" width="2" height="3" fill="#5eead4" opacity="0.7" />
+      <rect x="15" y="12" width="2" height="7" fill="#0d9488" />
+      <rect x="16" y="19" width="2" height="4" fill="#2dd4bf" opacity="0.7" />
+      <rect x="18" y="12" width="2" height="6" fill="#14b8a6" opacity="0.85" />
+      <rect x="20" y="18" width="2" height="4" fill="#fbbf24" opacity="0.5" />
+    </svg>
+  );
+}
+
+export function PixelSunkenRuinsSprite({ size = 210, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.56)}
+      viewBox="0 0 48 27"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Left Ancient Column */}
+      <rect x="4" y="6" width="6" height="2" fill="#1c3b4d" />
+      <rect x="5" y="8" width="4" height="14" fill="#132c3d" />
+      <rect x="6" y="9" width="1" height="12" fill="#2dd4bf" opacity="0.3" />
+      <rect x="3" y="22" width="8" height="2" fill="#1c3b4d" />
+
+      {/* Center Broken Arch & Pediment */}
+      <rect x="13" y="4" width="22" height="3" fill="#1c3b4d" />
+      <rect x="16" y="2" width="16" height="2" fill="#153042" />
+      <rect x="15" y="7" width="4" height="15" fill="#112737" />
+      <rect x="29" y="7" width="4" height="10" fill="#112737" />
+      {/* Glowing Runes on Stone */}
+      <rect x="16" y="10" width="2" height="1" fill="#2dd4bf" opacity="0.75" />
+      <rect x="16" y="13" width="2" height="1" fill="#fbbf24" opacity="0.65" />
+      <rect x="30" y="10" width="2" height="1" fill="#2dd4bf" opacity="0.75" />
+
+      {/* Glowing Golden Krillion Chest / Altar in Center */}
+      <rect x="20" y="17" width="8" height="5" fill="#b45309" />
+      <rect x="20" y="16" width="8" height="2" fill="#f59e0b" />
+      <rect x="23" y="17" width="2" height="2" fill="#fef08a" />
+      <rect x="21" y="14" width="6" height="2" fill="#fde047" opacity="0.45" />
+
+      {/* Right Fallen Column */}
+      <rect x="37" y="13" width="5" height="9" fill="#132c3d" />
+      <rect x="36" y="22" width="7" height="2" fill="#1c3b4d" />
+      <rect x="42" y="19" width="4" height="3" fill="#0d9488" opacity="0.5" />
+
+      {/* Abyssal Trench Stone Floor */}
+      <rect x="0" y="24" width="48" height="3" fill="#07121c" />
+      <rect x="18" y="23" width="12" height="1" fill="#fbbf24" opacity="0.4" />
+    </svg>
+  );
+}

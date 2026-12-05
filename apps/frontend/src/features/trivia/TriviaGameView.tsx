@@ -8,11 +8,6 @@ import type {
   SubmitTriviaAnswerResponse,
 } from '@musickrillion/shared';
 import { AudioClipPlayer } from '../../components/AudioClipPlayer';
-import { BuddyMiniSprite } from '../../components/FullOceanBackdrop';
-import {
-  PixelDiverSprite,
-  PixelMusicNoteSprite,
-} from '../../components/PixelSprites';
 import { VerticalTimerBar } from '../../components/VerticalTimerBar';
 import { useCountdown } from '../../hooks/useCountdown';
 import { apiSubmitTriviaAnswer } from '../../services/apiClient';
@@ -36,7 +31,6 @@ const CHOICE_KEYS = ['A', 'B', 'C', 'D'];
 
 export function TriviaGameView({
   session,
-  selectedBuddy,
   onCelebrate,
   onFinish,
 }: TriviaGameViewProps) {
@@ -159,34 +153,14 @@ export function TriviaGameView({
 
   return (
     <main className="ocean-play-stage">
-      {/* Compact mobile diver strip for Trivia (musical ocean diver with notes, no descending depth meter) */}
-      <div className="mobile-diver-strip is-trivia">
-        <div className="mobile-diver-sprite bob-diver">
-          <PixelDiverSprite size={50} />
-          <BuddyMiniSprite buddy={selectedBuddy} size={24} />
-        </div>
-        <div className="mobile-diver-meta">
-          <div className="mobile-diver-top">
-            <span className="ocean-depth-meters">TRIVIA SUBMARINA</span>
-            <span className="trivia-notes-inline" aria-hidden="true">
-              <PixelMusicNoteSprite size={14} variant="teal" />
-              <PixelMusicNoteSprite size={14} variant="amber" />
-            </span>
-          </div>
-          <span className="mobile-trivia-sub">
-            {totalPoints} pts acumulados · Pregunta {roundIdx + 1} de {questions.length}
-          </span>
-        </div>
-      </div>
-
       <div className="game-hud">
         <div className="hud-pills">
           <span className="hud-badge is-amber pixel-font">
             <Headphones size={14} />
-            {session.isDaily ? 'DIARIO TRIVIA' : 'TRIVIA MUSICAL'}
+            {session.isDaily ? 'DIARIO TRIVIA' : 'TRIVIA'}
           </span>
           <span className="hud-badge pixel-font">
-            PREGUNTA {roundIdx + 1}/{questions.length}
+            {roundIdx + 1}/{questions.length}
           </span>
           <span className="hud-badge is-teal pixel-font">{totalPoints} PTS</span>
         </div>
