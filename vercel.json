@@ -6,7 +6,7 @@
       "framework": "express",
       "entrypoint": "src/index.ts",
       "installCommand": "cd ../.. && pnpm install",
-      "buildCommand": "pnpm --filter @musickrillion/shared build && pnpm run build",
+      "buildCommand": "pnpm --filter @musickrillion/shared build && pnpm run typecheck",
       "functions": {
         "src/index.ts": {
           "maxDuration": 15

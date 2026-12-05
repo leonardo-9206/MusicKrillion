@@ -24,5 +24,3 @@ export function configureApp(app: Express): Express {
 export function createApp(): Express {
   return configureApp(express());
 }
-
-export default createApp();
