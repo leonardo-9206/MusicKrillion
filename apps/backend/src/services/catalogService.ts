@@ -1,6 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import {
   DECADE_LABELS,
   GENRE_LABELS,
@@ -10,6 +7,7 @@ import {
   type GameFilters,
   type GenreId,
 } from '@musickrillion/shared';
+import rawCatalog from '../data/catalog.json' with { type: 'json' };
 
 export interface CatalogTrack {
   deezerId: number;
@@ -47,25 +45,9 @@ export interface CatalogArtist {
 
 let cachedCatalog: CatalogArtist[] | null = null;
 
-function resolveCatalogPath(): string {
-  const currentDir = path.dirname(fileURLToPath(import.meta.url));
-  const candidates = [
-    path.resolve(currentDir, '../data/catalog.json'),
-    path.resolve(currentDir, '../../src/data/catalog.json'),
-    path.resolve(process.cwd(), 'apps/backend/src/data/catalog.json'),
-    path.resolve(process.cwd(), 'src/data/catalog.json'),
-  ];
-  for (const p of candidates) {
-    if (fs.existsSync(p)) return p;
-  }
-  throw new Error(`Catalog file not found. Searched: ${candidates.join(', ')}`);
-}
-
 export function loadCatalog(): CatalogArtist[] {
   if (cachedCatalog) return cachedCatalog;
-  const catalogPath = resolveCatalogPath();
-  const raw = fs.readFileSync(catalogPath, 'utf-8');
-  cachedCatalog = JSON.parse(raw) as CatalogArtist[];
+  cachedCatalog = rawCatalog as CatalogArtist[];
   return cachedCatalog;
 }
 

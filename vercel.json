@@ -9,8 +9,7 @@
       "buildCommand": "pnpm --filter @musickrillion/shared build && pnpm run build",
       "functions": {
         "src/index.ts": {
-          "maxDuration": 15,
-          "includeFiles": "{src/data/catalog.json,apps/backend/src/data/catalog.json}"
+          "maxDuration": 15
         }
       }
     },

@@ -9,12 +9,19 @@ import {
   handleSubmitKrillionAnswer,
   handleSubmitTriviaAnswer,
 } from '../controllers/gameController.js';
+import { loadCatalog } from '../services/catalogService.js';
 
 export function createV1Router(): Router {
   const router = Router();
 
   router.get('/health', (_req, res) => {
-    res.json({ ok: true, service: 'musickrillion-api', timestamp: new Date().toISOString() });
+    const catalog = loadCatalog();
+    res.json({
+      ok: true,
+      service: 'musickrillion-api',
+      artistsCount: catalog.length,
+      timestamp: new Date().toISOString(),
+    });
   });
 
   // Catalog endpoints
