@@ -226,7 +226,7 @@ export function ResultsView({
                     </div>
                   </div>
 
-                  {isOpen && (
+                  {isOpen && rec.result.catchReveal && (
                     <div
                       style={{
                         padding: '12px 16px 16px',
@@ -237,7 +237,7 @@ export function ResultsView({
                       }}
                     >
                       {RARITY_ORDER.map((tierId) => {
-                        const list = rec.result.catchReveal.allByTier[tierId];
+                        const list = rec.result.catchReveal?.allByTier[tierId];
                         if (!list || list.length === 0) return null;
                         const info = RARITY_TIERS[tierId];
                         return (

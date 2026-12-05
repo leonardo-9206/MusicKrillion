@@ -178,7 +178,12 @@ export function submitKrillionAnswer(
     throw new GameError('Índice de ronda inválido.', 404);
   }
 
-  return evaluateKrillionAnswer(question, req.answer ?? '', Boolean(req.timedOut));
+  return evaluateKrillionAnswer(
+    question,
+    req.answer ?? '',
+    Boolean(req.timedOut),
+    Boolean(req.revealOnMiss || req.timedOut)
+  );
 }
 
 export function submitTriviaAnswer(req: SubmitTriviaAnswerRequest): SubmitTriviaAnswerResponse {

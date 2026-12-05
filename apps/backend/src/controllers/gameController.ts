@@ -37,6 +37,7 @@ const krillionAnswerSchema = z.object({
   questionIndex: z.number().int().min(0).max(20),
   answer: z.string().max(160),
   timedOut: z.boolean().optional(),
+  revealOnMiss: z.boolean().optional(),
 });
 
 const triviaAnswerSchema = z.object({

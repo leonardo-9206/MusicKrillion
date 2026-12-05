@@ -390,7 +390,8 @@ export function toPublicKrillionQuestion(q: InternalKrillionQuestion): PublicKri
 export function evaluateKrillionAnswer(
   question: InternalKrillionQuestion,
   userAnswer: string,
-  timedOut = false
+  timedOut = false,
+  revealOnMiss = true
 ): SubmitKrillionAnswerResponse {
   const trimmed = userAnswer.trim();
 
@@ -404,6 +405,17 @@ export function evaluateKrillionAnswer(
           }))
         )
       : null;
+
+  if (!match && !revealOnMiss) {
+    return {
+      questionIndex: question.index,
+      accepted: false,
+      submittedAnswer: trimmed,
+      tier: 'miss',
+      points: 0,
+      depthMeters: 0,
+    };
+  }
 
   const allByTier: Record<Exclude<RarityTierId, 'miss'>, KrillionAnswerEntry[]> = {
     one_in_a_krillion: [],

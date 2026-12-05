@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowRight, Clock, Loader2, Send, Waves } from 'lucide-react';
+import { AlertCircle, ArrowRight, Clock, Loader2, Send, Waves } from 'lucide-react';
 import type {
   PublicKrillionQuestion,
   RarityTierId,
@@ -29,6 +29,9 @@ export function KrillionGameView({ session, onFinish }: KrillionGameViewProps) {
   const [inputValue, setInputValue] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [currentResult, setCurrentResult] = useState<SubmitKrillionAnswerResponse | null>(null);
+  const [failedAttempts, setFailedAttempts] = useState<string[]>([]);
+  const [missNotice, setMissNotice] = useState<string | null>(null);
+  const [shakeTick, setShakeTick] = useState(0);
   const [records, setRecords] = useState<KrillionRoundRecord[]>([]);
   const [error, setError] = useState<string | null>(null);
 
@@ -51,35 +54,69 @@ export function KrillionGameView({ session, onFinish }: KrillionGameViewProps) {
   }, [roundIdx, currentResult]);
 
   const submitAnswer = useCallback(
-    async (answerText: string, timedOut = false) => {
+    async (answerText: string, options?: { timedOut?: boolean; giveUp?: boolean }) => {
       if (submitting || currentResult || !question) return;
+      const timedOut = Boolean(options?.timedOut);
+      const giveUp = Boolean(options?.giveUp);
+      const trimmed = answerText.trim();
+
+      if (!timedOut && !giveUp && trimmed.length === 0) return;
+
+      // Avoid burning a round-trip if they already tried the exact same invalid string
+      if (
+        !timedOut &&
+        !giveUp &&
+        failedAttempts.some((a) => a.toLowerCase() === trimmed.toLowerCase())
+      ) {
+        setMissNotice(`Ya intentaste "${trimmed}" — prueba con otra respuesta.`);
+        setShakeTick((t) => t + 1);
+        setInputValue('');
+        inputRef.current?.focus();
+        return;
+      }
+
+      const revealOnMiss = timedOut || giveUp;
       setSubmitting(true);
       setError(null);
+
       try {
         const res = await apiSubmitKrillionAnswer({
           sessionToken: session.sessionToken,
           questionIndex: question.index,
-          answer: answerText,
-          timedOut,
+          answer: trimmed,
+          timedOut: timedOut && trimmed.length === 0,
+          revealOnMiss,
         });
-        setCurrentResult(res);
-        setRecords((prev) => [...prev, { question, result: res }]);
+
+        if (res.accepted || revealOnMiss) {
+          setMissNotice(null);
+          setCurrentResult(res);
+          setRecords((prev) => [...prev, { question, result: res }]);
+        } else {
+          // Wrong guess while time remains: let the player keep trying!
+          setFailedAttempts((prev) => [...prev, trimmed]);
+          setMissNotice(`"${trimmed}" no está en el listado — ¡intenta con otra!`);
+          setShakeTick((t) => t + 1);
+          setInputValue('');
+          window.setTimeout(() => inputRef.current?.focus(), 0);
+        }
       } catch (err: any) {
         setError(err?.message || 'Error al validar la respuesta.');
       } finally {
         setSubmitting(false);
       }
     },
-    [submitting, currentResult, question, session.sessionToken]
+    [submitting, currentResult, question, session.sessionToken, failedAttempts]
   );
 
   const handleTimerExpire = useCallback(() => {
-    void submitAnswer(inputValue, inputValue.trim().length === 0);
+    // If the player typed something right before 0s, give it one final check; otherwise lock as miss
+    void submitAnswer(inputValue, { timedOut: true });
   }, [submitAnswer, inputValue]);
 
   const { remainingSeconds, ratio, isUnlimited } = useCountdown({
     totalSeconds: session.timerSeconds,
-    active: !currentResult && !submitting,
+    active: !currentResult,
     resetKey: roundIdx,
     onExpire: handleTimerExpire,
   });
@@ -92,6 +129,8 @@ export function KrillionGameView({ session, onFinish }: KrillionGameViewProps) {
     setRoundIdx((i) => i + 1);
     setInputValue('');
     setCurrentResult(null);
+    setFailedAttempts([]);
+    setMissNotice(null);
     setError(null);
   }, [roundIdx, questions.length, onFinish, records]);
 
@@ -181,43 +220,69 @@ export function KrillionGameView({ session, onFinish }: KrillionGameViewProps) {
           </div>
 
           {!currentResult ? (
-            <form
-              className="answer-form"
-              onSubmit={(e) => {
-                e.preventDefault();
-                void submitAnswer(inputValue, false);
-              }}
-            >
-              <input
-                ref={inputRef}
-                id="input-krillion-answer"
-                type="text"
-                className="text-input"
-                placeholder="Escribe tu respuesta (sin preocuparte por acentos)..."
-                value={inputValue}
-                onChange={(e) => setInputValue(e.target.value)}
-                disabled={submitting}
-                autoComplete="off"
-              />
-              <button
-                id="btn-krillion-submit"
-                type="submit"
-                className="btn btn-primary"
-                disabled={submitting || inputValue.trim().length === 0}
+            <div className="krillion-input-stack">
+              <motion.form
+                key={shakeTick}
+                animate={shakeTick > 0 ? { x: [0, -8, 8, -6, 6, -3, 0] } : undefined}
+                transition={{ duration: 0.34 }}
+                className="answer-form"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void submitAnswer(inputValue);
+                }}
               >
-                {submitting ? <Loader2 size={18} className="spin" /> : <Send size={18} />}
-                <span>Enviar</span>
-              </button>
-              <button
-                id="btn-krillion-skip"
-                type="button"
-                className="btn btn-ghost"
-                disabled={submitting}
-                onClick={() => void submitAnswer('', true)}
-              >
-                Pasar
-              </button>
-            </form>
+                <input
+                  ref={inputRef}
+                  id="input-krillion-answer"
+                  type="text"
+                  className={`text-input ${missNotice ? 'is-miss-input' : ''}`}
+                  placeholder="Escribe tu respuesta (puedes intentar varias hasta que acabe el tiempo)..."
+                  value={inputValue}
+                  onChange={(e) => {
+                    setInputValue(e.target.value);
+                    if (missNotice) setMissNotice(null);
+                  }}
+                  disabled={submitting}
+                  autoComplete="off"
+                />
+                <button
+                  id="btn-krillion-submit"
+                  type="submit"
+                  className="btn btn-primary"
+                  disabled={submitting || inputValue.trim().length === 0}
+                >
+                  {submitting ? <Loader2 size={18} className="spin" /> : <Send size={18} />}
+                  <span>Enviar</span>
+                </button>
+                <button
+                  id="btn-krillion-skip"
+                  type="button"
+                  className="btn btn-ghost"
+                  disabled={submitting}
+                  onClick={() => void submitAnswer('', { giveUp: true })}
+                >
+                  Pasar
+                </button>
+              </motion.form>
+
+              {missNotice && (
+                <p className="miss-inline-banner" role="status">
+                  <AlertCircle size={16} />
+                  <span>{missNotice}</span>
+                </p>
+              )}
+
+              {failedAttempts.length > 0 && (
+                <div className="failed-attempts-row" aria-label="Intentos anteriores">
+                  <span className="failed-attempts-label">Intentos fuera de lista:</span>
+                  {failedAttempts.map((attempt, i) => (
+                    <span key={`${attempt}-${i}`} className="failed-attempt-chip">
+                      ✕ {attempt}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
           ) : (
             <motion.div
               initial={{ opacity: 0, scale: 0.98 }}
@@ -258,37 +323,39 @@ export function KrillionGameView({ session, onFinish }: KrillionGameViewProps) {
                 ) : (
                   <p style={{ fontSize: '1rem', color: 'var(--ink-secondary)' }}>
                     {currentResult.submittedAnswer
-                      ? `"${currentResult.submittedAnswer}" no apareció en la lista válida para esta pregunta.`
+                      ? `Se acabó el tiempo y "${currentResult.submittedAnswer}" no estaba en la lista.`
                       : 'Se acabó el tiempo o pasaste esta ronda.'}
                   </p>
                 )}
               </div>
 
-              <div className="catch-columns">
-                <div className="catch-col">
-                  <h4>Joyas más raras (One in a Krillion / Deep Cut)</h4>
-                  <ul className="catch-list">
-                    {currentResult.catchReveal.topRare.map((item) => (
-                      <li key={item.display}>
-                        <strong>{item.display}</strong>
-                        <span className="catch-pts">{item.points} pts</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+              {currentResult.catchReveal && (
+                <div className="catch-columns">
+                  <div className="catch-col">
+                    <h4>Joyas más raras (One in a Krillion / Deep Cut)</h4>
+                    <ul className="catch-list">
+                      {currentResult.catchReveal.topRare.map((item) => (
+                        <li key={item.display}>
+                          <strong>{item.display}</strong>
+                          <span className="catch-pts">{item.points} pts</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
-                <div className="catch-col">
-                  <h4>Respuestas más comunes (Superficie)</h4>
-                  <ul className="catch-list">
-                    {currentResult.catchReveal.mostCommon.map((item) => (
-                      <li key={item.display}>
-                        <strong>{item.display}</strong>
-                        <span className="catch-pts">{item.points} pts</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <div className="catch-col">
+                    <h4>Respuestas más comunes (Superficie)</h4>
+                    <ul className="catch-list">
+                      {currentResult.catchReveal.mostCommon.map((item) => (
+                        <li key={item.display}>
+                          <strong>{item.display}</strong>
+                          <span className="catch-pts">{item.points} pts</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
-              </div>
+              )}
 
               <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
                 <button

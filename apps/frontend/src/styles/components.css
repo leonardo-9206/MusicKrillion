@@ -1264,3 +1264,54 @@
 .spin {
   animation: spinAnim 0.85s linear infinite;
 }
+
+/* Krillion retry inline feedback */
+.krillion-input-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.text-input.is-miss-input {
+  border-color: var(--coral);
+}
+
+.miss-inline-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--coral-soft);
+  border: 1px solid hsla(8, 78%, 58%, 0.35);
+  color: hsl(8, 90%, 74%);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.failed-attempts-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.failed-attempts-label {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-right: 2px;
+}
+
+.failed-attempt-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: hsla(8, 78%, 58%, 0.1);
+  border: 1px solid hsla(8, 78%, 58%, 0.24);
+  color: var(--ink-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: line-through;
+  text-decoration-color: hsla(8, 78%, 58%, 0.55);
+}

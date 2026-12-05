@@ -135,6 +135,8 @@ export interface SubmitKrillionAnswerRequest {
   questionIndex: number;
   answer: string;
   timedOut?: boolean;
+  /** When false (default), an invalid guess does not reveal answers so the player can keep trying */
+  revealOnMiss?: boolean;
 }
 
 export interface SubmitKrillionAnswerResponse {
@@ -146,8 +148,8 @@ export interface SubmitKrillionAnswerResponse {
   tier: RarityTierId;
   points: number;
   depthMeters: number;
-  /** Sample of answers grouped by rarity so the player sees what else existed ("El Hallazgo") */
-  catchReveal: {
+  /** Sample of answers grouped by rarity ("El Hallazgo"); omitted on non-final wrong attempts */
+  catchReveal?: {
     topRare: KrillionAnswerEntry[];
     mostCommon: KrillionAnswerEntry[];
     allByTier: Record<Exclude<RarityTierId, 'miss'>, KrillionAnswerEntry[]>;

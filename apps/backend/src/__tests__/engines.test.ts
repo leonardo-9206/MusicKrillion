@@ -60,6 +60,14 @@ describe('KrillionEngine', () => {
     expect(resRare.accepted).toBe(true);
     expect(resRare.points).toBeGreaterThan(resObvious.points);
     expect(resRare.tier).toBe('one_in_a_krillion');
+
+    const intermediateMiss = evaluateKrillionAnswer(tracksQ!, 'cancion inventada xyz', false, false);
+    expect(intermediateMiss.accepted).toBe(false);
+    expect(intermediateMiss.catchReveal).toBeUndefined();
+
+    const finalMiss = evaluateKrillionAnswer(tracksQ!, 'cancion inventada xyz', true, true);
+    expect(finalMiss.accepted).toBe(false);
+    expect(finalMiss.catchReveal).toBeDefined();
   });
 });
 
