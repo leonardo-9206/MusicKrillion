@@ -1,0 +1,8 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+dangerouslyAllowAllBuilds: true
+
+onlyBuiltDependencies:
+  - esbuild

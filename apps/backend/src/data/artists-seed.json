@@ -1,0 +1,6607 @@
+[
+  {
+    "id": "nsync",
+    "name": "*NSYNC",
+    "aliases": [
+      "NSYNC",
+      "N Sync"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "not",
+    "name": "$NOT",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "uicideboy",
+    "name": "$uicideboy$",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "2-chainz",
+    "name": "2 Chainz",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "21-savage",
+    "name": "21 Savage",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "6ix9ine",
+    "name": "6ix9ine",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "6lack",
+    "name": "6LACK",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a-boogie-wit-da-hoodie",
+    "name": "A Boogie Wit da Hoodie",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a-ap-ferg",
+    "name": "A$AP Ferg",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "a-ap-rocky",
+    "name": "A$AP Rocky",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "abba",
+    "name": "ABBA",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "ac-dc",
+    "name": "AC/DC",
+    "aliases": [
+      "ACDC"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "acestoaces",
+    "name": "AcesToAces",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "adolescent-s-orquesta",
+    "name": "Adolescent's Orquesta",
+    "aliases": [
+      "Adolescentes Orquesta",
+      "Los Adolescentes"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "alanis-morissette",
+    "name": "Alanis Morissette",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "alberto-vazquez",
+    "name": "Alberto Vázquez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s"
+    ]
+  },
+  {
+    "id": "alejandra-avalos",
+    "name": "Alejandra Ávalos",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "alejandra-guzman",
+    "name": "Alejandra Guzmán",
+    "aliases": [
+      "La Guzmán"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "alejandro-fernandez",
+    "name": "Alejandro Fernández",
+    "aliases": [
+      "El Potrillo"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "alejandro-sanz",
+    "name": "Alejandro Sanz",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "aleks-syntek",
+    "name": "Aleks Syntek",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "rock_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "alicia-villarreal",
+    "name": "Alicia Villarreal",
+    "aliases": [
+      "La Güerita Consentida"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "alvaro-diaz",
+    "name": "Alvaro Diaz",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "amanda-miguel",
+    "name": "Amanda Miguel",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "amaury-gutierrez",
+    "name": "Amaury Gutiérrez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "amine",
+    "name": "Aminé",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "anderson-paak",
+    "name": "Anderson .Paak",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "andre-3000",
+    "name": "André 3000",
+    "aliases": [
+      "Andre 3000"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "anna-wise",
+    "name": "Anna Wise",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "arcangel",
+    "name": "Arcángel",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "arctic-monkeys",
+    "name": "Arctic Monkeys",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ariana-grande",
+    "name": "Ariana Grande",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "pop_disco_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "baby-keem",
+    "name": "Baby Keem",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "bacilos",
+    "name": "Bacilos",
+    "aliases": [
+      "Los Bacilos"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "backstreet-boys",
+    "name": "Backstreet Boys",
+    "aliases": [
+      "BSB"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "bad-bunny",
+    "name": "Bad Bunny",
+    "aliases": [
+      "Benito",
+      "El Conejo Malo"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "banda-cuisillos",
+    "name": "Banda Cuisillos",
+    "aliases": [
+      "Cuisillos"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "banda-el-recodo",
+    "name": "Banda El Recodo",
+    "aliases": [
+      "El Recodo",
+      "La Madre de Todas las Bandas"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "banda-los-recoditos",
+    "name": "Banda Los Recoditos",
+    "aliases": [
+      "Los Recoditos"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "banda-machos",
+    "name": "Banda Machos",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "banda-maguey",
+    "name": "Banda Maguey",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "banda-ms",
+    "name": "Banda MS",
+    "aliases": [
+      "Banda MS de Sergio Lizárraga"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "barbra-streisand",
+    "name": "Barbra Streisand",
+    "aliases": [
+      "Barbara Streisand"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "bas",
+    "name": "Bas",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "bassjackers",
+    "name": "Bassjackers",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "bbno",
+    "name": "bbno$",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "beach-house",
+    "name": "Beach House",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "bee-gees",
+    "name": "Bee Gees",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "belanova",
+    "name": "Belanova",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "benny-blanco",
+    "name": "benny blanco",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "benny-the-butcher",
+    "name": "Benny The Butcher",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "big-sean",
+    "name": "Big Sean",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "bilal",
+    "name": "Bilal",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "billie-eilish",
+    "name": "Billie Eilish",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "pop_disco_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "black-sabbath",
+    "name": "Black Sabbath",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "bob-marley-the-wailers",
+    "name": "Bob Marley & The Wailers",
+    "aliases": [
+      "Bob Marley"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s"
+    ]
+  },
+  {
+    "id": "bobby-pulido",
+    "name": "Bobby Pulido",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "bon-jovi",
+    "name": "Bon Jovi",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "brent-faiyaz",
+    "name": "Brent Faiyaz",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "britney-spears",
+    "name": "Britney Spears",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "brooks",
+    "name": "Brooks",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "brujeria",
+    "name": "Brujeria",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "bruno-mars",
+    "name": "Bruno Mars",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "bryan-adams",
+    "name": "Bryan Adams",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "c-tangana",
+    "name": "C. Tangana",
+    "aliases": [
+      "El Madrileño"
+    ],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "cafe-quijano",
+    "name": "Café Quijano",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "rock_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "calibre-50",
+    "name": "Calibre 50",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "calvin-harris",
+    "name": "Calvin Harris",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "camila",
+    "name": "Camila",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "camilo-sesto",
+    "name": "Camilo Sesto",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "carin-leon",
+    "name": "Carin León",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "carlos-cuevas",
+    "name": "Carlos Cuevas",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "carlos-vives",
+    "name": "Carlos Vives",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "carlos-y-jose",
+    "name": "Carlos y José",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "cartel-de-santa",
+    "name": "Cartel de Santa",
+    "aliases": [
+      "Babo"
+    ],
+    "pool": "papas",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "central-cee",
+    "name": "Central Cee",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "chalino-sanchez",
+    "name": "Chalino Sánchez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "chance-the-rapper",
+    "name": "Chance the Rapper",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "charlie-zaa",
+    "name": "Charlie Zaa",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "chayanne",
+    "name": "Chayanne",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "chicago",
+    "name": "Chicago",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "chief-keef",
+    "name": "Chief Keef",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "childish-gambino",
+    "name": "Childish Gambino",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "chino-nacho",
+    "name": "Chino & Nacho",
+    "aliases": [
+      "Chino y Nacho"
+    ],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano",
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "chris-brown",
+    "name": "Chris Brown",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "christian-nodal",
+    "name": "Christian Nodal",
+    "aliases": [
+      "Nodal"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "christina-aguilera",
+    "name": "Christina Aguilera",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "cigarettes-after-sex",
+    "name": "Cigarettes After Sex",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "clairo",
+    "name": "Clairo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "clipse",
+    "name": "Clipse",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "comethazine",
+    "name": "Comethazine",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "conjunto-primavera",
+    "name": "Conjunto Primavera",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "conway-the-machine",
+    "name": "Conway the Machine",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "cordae",
+    "name": "Cordae",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "creedence-clearwater-revival",
+    "name": "Creedence Clearwater Revival",
+    "aliases": [
+      "CCR",
+      "Creedence"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s"
+    ]
+  },
+  {
+    "id": "cristian-castro",
+    "name": "Cristian Castro",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "cumbia-pedregal",
+    "name": "Cumbia Pedregal",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "cyndi-lauper",
+    "name": "Cyndi Lauper",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s"
+    ]
+  },
+  {
+    "id": "dababy",
+    "name": "DaBaby",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "daddy-yankee",
+    "name": "Daddy Yankee",
+    "aliases": [
+      "El Cangri",
+      "DY"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "daft-punk",
+    "name": "Daft Punk",
+    "aliases": [],
+    "pool": "ambos",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "daniel-caesar",
+    "name": "Daniel Caesar",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "daniela-romo",
+    "name": "Daniela Romo",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "danna-paola",
+    "name": "Danna Paola",
+    "aliases": [
+      "Danna"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "dave",
+    "name": "Dave",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "david-guetta",
+    "name": "David Guetta",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "david-pabon",
+    "name": "David Pabón",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "deftones",
+    "name": "Deftones",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "denzel-curry",
+    "name": "Denzel Curry",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "diana-gordon",
+    "name": "Diana Gordon",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "diego-verdaguer",
+    "name": "Diego Verdaguer",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "diplo",
+    "name": "Diplo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "dj-premier",
+    "name": "DJ Premier",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "dj-scheme",
+    "name": "DJ Scheme",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "doechii",
+    "name": "Doechii",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "doja-cat",
+    "name": "Doja Cat",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "don-diablo",
+    "name": "Don Diablo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "don-omar",
+    "name": "Don Omar",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "don-toliver",
+    "name": "Don Toliver",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "donna-summer",
+    "name": "Donna Summer",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "drake",
+    "name": "Drake",
+    "aliases": [
+      "Drizzy",
+      "Champagne Papi"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "duran-duran",
+    "name": "Duran Duran",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "earl-sweatshirt",
+    "name": "Earl Sweatshirt",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "eddie-santiago",
+    "name": "Eddie Santiago",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "eden-munoz",
+    "name": "Edén Muñoz",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "edith-marquez",
+    "name": "Edith Márquez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "el-chapo-de-sinaloa",
+    "name": "El Chapo de Sinaloa",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "el-tri",
+    "name": "El Tri",
+    "aliases": [
+      "Álex Lora",
+      "Three Souls in My Mind"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "eladio-carrion",
+    "name": "Eladio Carrion",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "elefante",
+    "name": "Elefante",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "elvis-crespo",
+    "name": "Elvis Crespo",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "eminem",
+    "name": "Eminem",
+    "aliases": [
+      "Slim Shady",
+      "Marshall Mathers"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "emmanuel",
+    "name": "Emmanuel",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "enanitos-verdes",
+    "name": "Enanitos Verdes",
+    "aliases": [
+      "Los Enanitos Verdes"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "enrique-iglesias",
+    "name": "Enrique Iglesias",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "feid",
+    "name": "Feid",
+    "aliases": [
+      "Ferxxo"
+    ],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "fetty-wap",
+    "name": "Fetty Wap",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "five",
+    "name": "Five",
+    "aliases": [
+      "5ive"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "flex",
+    "name": "Flex",
+    "searchQuery": "Nigga Flex",
+    "aliases": [
+      "Nigga"
+    ],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "fobia",
+    "name": "Fobia",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "fools-garden",
+    "name": "Fools Garden",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "foushee",
+    "name": "Fousheé",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "franco-de-vita",
+    "name": "Franco De Vita",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "frank-ocean",
+    "name": "Frank Ocean",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "frankie-ruiz",
+    "name": "Frankie Ruiz",
+    "aliases": [
+      "El Papá de la Salsa"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "freddie-gibbs",
+    "name": "Freddie Gibbs",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "french-montana",
+    "name": "French Montana",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "future",
+    "name": "Future",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "galy-galiano",
+    "name": "Galy Galiano",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "george-michael",
+    "name": "George Michael",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "germ",
+    "name": "Germ",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ghostemane",
+    "name": "Ghostemane",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "gianluca-grignani",
+    "name": "Gianluca Grignani",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "gilbert-o-sullivan",
+    "name": "Gilbert O'Sullivan",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s"
+    ]
+  },
+  {
+    "id": "gilberto-santa-rosa",
+    "name": "Gilberto Santa Rosa",
+    "aliases": [
+      "El Caballero de la Salsa"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "giveon",
+    "name": "GIVĒON",
+    "aliases": [
+      "Giveon"
+    ],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "gloria-gaynor",
+    "name": "Gloria Gaynor",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "gorillaz",
+    "name": "Gorillaz",
+    "aliases": [],
+    "pool": "ambos",
+    "genres": [
+      "rnb_indie_electronica",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "grupo-canaveral",
+    "name": "Grupo Cañaveral",
+    "aliases": [
+      "Cañaveral"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "grupo-firme",
+    "name": "Grupo Firme",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "grupo-frontera",
+    "name": "Grupo Frontera",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "grupo-limite",
+    "name": "Grupo Límite",
+    "aliases": [
+      "Límite"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "grupo-niche",
+    "name": "Grupo Niche",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "grupo-palomo",
+    "name": "Grupo Palomo",
+    "aliases": [
+      "Palomo"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "guayacan-orquesta",
+    "name": "Guayacán Orquesta",
+    "aliases": [
+      "Orquesta Guayacán"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "gucci-mane",
+    "name": "Gucci Mane",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "gunna",
+    "name": "Gunna",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "guns-n-roses",
+    "name": "Guns N' Roses",
+    "aliases": [
+      "Guns N Roses",
+      "GNR"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "ha-ash",
+    "name": "Ha*Ash",
+    "aliases": [
+      "Ha Ash",
+      "Haash"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "hardwell",
+    "name": "Hardwell",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "hombres-g",
+    "name": "Hombres G",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "hoobastank",
+    "name": "Hoobastank",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "iamjakehill",
+    "name": "iamjakehill",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "iann-dior",
+    "name": "iann dior",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "idealism",
+    "name": "Idealism",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "intocable",
+    "name": "Intocable",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "isaiah-rashad",
+    "name": "Isaiah Rashad",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "issac-delgado",
+    "name": "Issac Delgado",
+    "aliases": [
+      "Isaac Delgado"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "j-cole",
+    "name": "J. Cole",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jack-harlow",
+    "name": "Jack Harlow",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jackboys",
+    "name": "JACKBOYS",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jaden",
+    "name": "Jaden",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "james-blake",
+    "name": "James Blake",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jay-rock",
+    "name": "Jay Rock",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jay-z",
+    "name": "JAY-Z",
+    "aliases": [
+      "Jay Z",
+      "Hov"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "jenni-rivera",
+    "name": "Jenni Rivera",
+    "aliases": [
+      "La Diva de la Banda"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "jev",
+    "name": "jev.",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jhayco",
+    "name": "JHAYCO",
+    "aliases": [
+      "Jhay Cortez"
+    ],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jid",
+    "name": "JID",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "joan-sebastian",
+    "name": "Joan Sebastian",
+    "aliases": [
+      "El Poeta del Pueblo",
+      "El Rey del Jaripeo"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "joe-fox",
+    "name": "Joe Fox",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "joey-bada",
+    "name": "Joey Bada$$",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "john-lennon",
+    "name": "John Lennon",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s"
+    ]
+  },
+  {
+    "id": "joji",
+    "name": "Joji",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jon-secada",
+    "name": "Jon Secada",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "jorge-medina",
+    "name": "Jorge Medina",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jorge-negrete",
+    "name": "Jorge Negrete",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "50s-60s"
+    ]
+  },
+  {
+    "id": "jose-jose",
+    "name": "José José",
+    "aliases": [
+      "El Príncipe de la Canción"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "jose-luis-perales",
+    "name": "José Luis Perales",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "jose-luis-rodriguez",
+    "name": "José Luis Rodríguez",
+    "aliases": [
+      "El Puma"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "jose-maria-napoleon",
+    "name": "José María Napoleón",
+    "aliases": [
+      "Napoleón"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "josh-a",
+    "name": "Josh A",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "joss-favela",
+    "name": "Joss Favela",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jowell-randy",
+    "name": "Jowell & Randy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "joyner-lucas",
+    "name": "Joyner Lucas",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "jpegmafia",
+    "name": "JPEGMAFIA",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "juan-gabriel",
+    "name": "Juan Gabriel",
+    "aliases": [
+      "Juanga",
+      "El Divo de Juárez"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "juan-luis-guerra",
+    "name": "Juan Luis Guerra",
+    "aliases": [
+      "Juan Luis Guerra 4.40"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "juanes",
+    "name": "Juanes",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "rock_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "juice-wrld",
+    "name": "Juice WRLD",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "juicy-j",
+    "name": "Juicy J",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "julian-casablancas",
+    "name": "Julian Casablancas",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "julion-alvarez",
+    "name": "Julión Álvarez",
+    "searchQuery": "Julion Alvarez y su Norteno Banda",
+    "aliases": [
+      "Julión Álvarez y Su Norteño Banda"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "junior-h",
+    "name": "Junior H",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "justice",
+    "name": "Justice",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kabah",
+    "name": "Kabah",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "kali-uchis",
+    "name": "Kali Uchis",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kansas",
+    "name": "Kansas",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s"
+    ]
+  },
+  {
+    "id": "kanye-west",
+    "name": "Kanye West",
+    "aliases": [
+      "Ye",
+      "Yeezy"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "karol-g",
+    "name": "KAROL G",
+    "aliases": [
+      "La Bichota"
+    ],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kaytramine",
+    "name": "KAYTRAMINÉ",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kaytranada",
+    "name": "KAYTRANADA",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kendrick-lamar",
+    "name": "Kendrick Lamar",
+    "aliases": [
+      "KDot",
+      "K.Dot"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kenny-mason",
+    "name": "Kenny Mason",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kevin-abstract",
+    "name": "Kevin Abstract",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "key-glock",
+    "name": "Key Glock",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kid-cudi",
+    "name": "Kid Cudi",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kids-see-ghosts",
+    "name": "KIDS SEE GHOSTS",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "killer-mike",
+    "name": "Killer Mike",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "killy",
+    "name": "KILLY",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "king-diamond",
+    "name": "King Diamond",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "king-von",
+    "name": "King Von",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kiss",
+    "name": "KISS",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "kodak-black",
+    "name": "Kodak Black",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kshmr",
+    "name": "KSHMR",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ksi",
+    "name": "KSI",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "kumbia-kings",
+    "name": "Kumbia Kings",
+    "aliases": [
+      "Cumbia Kings"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "la-arrolladora-banda-el-limon",
+    "name": "La Arrolladora Banda El Limón",
+    "aliases": [
+      "La Arrolladora"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "la-factoria",
+    "name": "La Factoría",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "la-oreja-de-van-gogh",
+    "name": "La Oreja de Van Gogh",
+    "aliases": [
+      "LODVG"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "la-original-banda-el-limon",
+    "name": "La Original Banda El Limón",
+    "aliases": [
+      "Banda El Limón",
+      "Banda Limón"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "la-quinta-estacion",
+    "name": "La Quinta Estación",
+    "aliases": [
+      "La 5a Estación"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "la-sonora-dinamita",
+    "name": "La Sonora Dinamita",
+    "aliases": [
+      "Sonora Dinamita"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "la-trakalosa-de-monterrey",
+    "name": "La Trakalosa de Monterrey",
+    "searchQuery": "Edwin Luna y La Trakalosa de Monterrey",
+    "aliases": [
+      "La Trakalosa",
+      "Edwin Luna y La Trakalosa de Monterrey"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "la-union",
+    "name": "La Unión",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "lady-gaga",
+    "name": "Lady Gaga",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lalo-mora",
+    "name": "Lalo Mora",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "lalo-rodriguez",
+    "name": "Lalo Rodríguez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "lana-del-rey",
+    "name": "Lana Del Rey",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "pop_disco_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "landon-cube",
+    "name": "Landon Cube",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lasso",
+    "name": "Lasso",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "laufey",
+    "name": "Laufey",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "laura-branigan",
+    "name": "Laura Branigan",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s"
+    ]
+  },
+  {
+    "id": "laura-leon",
+    "name": "Laura León",
+    "aliases": [
+      "La Tesorito"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "laura-pausini",
+    "name": "Laura Pausini",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "lentra",
+    "name": "lentra",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "leon-larregui",
+    "name": "León Larregui",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-baby",
+    "name": "Lil Baby",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-durk",
+    "name": "Lil Durk",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-loaded",
+    "name": "Lil Loaded",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-peep",
+    "name": "Lil Peep",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-pump",
+    "name": "Lil Pump",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-skies",
+    "name": "Lil Skies",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-tecca",
+    "name": "Lil Tecca",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-tjay",
+    "name": "Lil Tjay",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-uzi-vert",
+    "name": "Lil Uzi Vert",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lil-wayne",
+    "name": "Lil Wayne",
+    "aliases": [
+      "Weezy"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "lil-yachty",
+    "name": "Lil Yachty",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "logic",
+    "name": "Logic",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "lola-beltran",
+    "name": "Lola Beltrán",
+    "aliases": [
+      "Lola La Grande"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s"
+    ]
+  },
+  {
+    "id": "los-acosta",
+    "name": "Los Acosta",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "los-angeles-azules",
+    "name": "Los Ángeles Azules",
+    "aliases": [
+      "Ángeles Azules"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "los-bukis",
+    "name": "Los Bukis",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "los-cardenales-de-nuevo-leon",
+    "name": "Los Cardenales de Nuevo León",
+    "aliases": [
+      "Los Cardenales"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "los-huracanes-del-norte",
+    "name": "Los Huracanes del Norte",
+    "aliases": [
+      "Huracanes del Norte"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "los-invasores-de-nuevo-leon",
+    "name": "Los Invasores de Nuevo León",
+    "aliases": [
+      "Los Invasores"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "los-tigres-del-norte",
+    "name": "Los Tigres del Norte",
+    "aliases": [
+      "Tigres del Norte"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "los-tucanes-de-tijuana",
+    "name": "Los Tucanes de Tijuana",
+    "aliases": [
+      "Los Tucanes"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "luis-aguilar",
+    "name": "Luis Aguilar",
+    "aliases": [
+      "El Gallo Giro"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "50s-60s"
+    ]
+  },
+  {
+    "id": "luis-enrique",
+    "name": "Luis Enrique",
+    "aliases": [
+      "El Príncipe de la Salsa"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "luis-fonsi",
+    "name": "Luis Fonsi",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "luis-miguel",
+    "name": "Luis Miguel",
+    "aliases": [
+      "El Sol",
+      "Luismi",
+      "El Sol de México"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "mac-demarco",
+    "name": "Mac DeMarco",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "mac-miller",
+    "name": "Mac Miller",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "madlib",
+    "name": "Madlib",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "madonna",
+    "name": "Madonna",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "maelo-ruiz",
+    "name": "Maelo Ruiz",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "malice",
+    "name": "Malice",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "maluma",
+    "name": "Maluma",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "manoella-torres",
+    "name": "Manoella Torres",
+    "aliases": [
+      "Manuela Torres"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "manuel-turizo",
+    "name": "Manuel Turizo",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "marc-anthony",
+    "name": "Marc Anthony",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "marco-antonio-solis",
+    "name": "Marco Antonio Solís",
+    "aliases": [
+      "El Buki"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "maria-conchita-alonso",
+    "name": "María Conchita Alonso",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s"
+    ]
+  },
+  {
+    "id": "maria-jose",
+    "name": "María José",
+    "aliases": [
+      "La Josa"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "mariah-carey",
+    "name": "Mariah Carey",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "marilyn-manson",
+    "name": "Marilyn Manson",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "marisela",
+    "name": "Marisela",
+    "aliases": [
+      "La Dama de Hierro"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "marnik",
+    "name": "Marnik",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "maroon-5",
+    "name": "Maroon 5",
+    "aliases": [
+      "Maroon Five"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "marta-sanchez",
+    "name": "Marta Sánchez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "martin-garrix",
+    "name": "Martin Garrix",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "matisse",
+    "name": "Matisse",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "matute",
+    "name": "Matute",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "mecano",
+    "name": "Mecano",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "rock_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "meek-mill",
+    "name": "Meek Mill",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "men-i-trust",
+    "name": "Men I Trust",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "merenglass",
+    "name": "Merenglass",
+    "aliases": [
+      "Merengue Glass"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "metallica",
+    "name": "Metallica",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "metro-boomin",
+    "name": "Metro Boomin",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "mi-banda-el-mexicano",
+    "name": "Mi Banda El Mexicano",
+    "aliases": [
+      "Banda El Mexicano"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "aliases": [
+      "MJ",
+      "El Rey del Pop"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "migos",
+    "name": "Migos",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "miguel-bose",
+    "name": "Miguel Bosé",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "mijares",
+    "name": "Mijares",
+    "aliases": [
+      "Manuel Mijares"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "miley-cyrus",
+    "name": "Miley Cyrus",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "mocedades",
+    "name": "Mocedades",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "moenia",
+    "name": "Moenia",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "mora",
+    "name": "Mora",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "morray",
+    "name": "Morray",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "mustafa",
+    "name": "Mustafa",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "myke-towers",
+    "name": "Myke Towers",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "nas",
+    "name": "Nas",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "natalia-lafourcade",
+    "name": "Natalia Lafourcade",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "natanael-cano",
+    "name": "Natanael Cano",
+    "aliases": [
+      "Nata"
+    ],
+    "pool": "leo",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "nav",
+    "name": "NAV",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "new-kids-on-the-block",
+    "name": "New Kids on the Block",
+    "aliases": [
+      "NKOTB"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "nicho-hinojosa",
+    "name": "Nicho Hinojosa",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "nicki-minaj",
+    "name": "Nicki Minaj",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "nigo",
+    "name": "Nigo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "nle-choppa",
+    "name": "NLE Choppa",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "no-doubt",
+    "name": "No Doubt",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "not-for-radio",
+    "name": "Not For Radio",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "nsqk",
+    "name": "Nsqk",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "nengo-flow",
+    "name": "Ñengo Flow",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "oasis",
+    "name": "Oasis",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "offset",
+    "name": "Offset",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "olivia-newton-john",
+    "name": "Olivia Newton-John",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "omar-courtz",
+    "name": "Omar Courtz",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "ozuna",
+    "name": "Ozuna",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ozzy-osbourne",
+    "name": "Ozzy Osbourne",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "pablo-alboran",
+    "name": "Pablo Alborán",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "panteon-rococo",
+    "name": "Panteón Rococó",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "pantera",
+    "name": "Pantera",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "paquita-la-del-barrio",
+    "name": "Paquita la del Barrio",
+    "aliases": [
+      "Paquita"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "partynextdoor",
+    "name": "PARTYNEXTDOOR",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "paty-cantu",
+    "name": "Paty Cantú",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "paulina-rubio",
+    "name": "Paulina Rubio",
+    "aliases": [
+      "La Chica Dorada"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "pedro-infante",
+    "name": "Pedro Infante",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "50s-60s"
+    ]
+  },
+  {
+    "id": "pepe-aguilar",
+    "name": "Pepe Aguilar",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "peso-pluma",
+    "name": "Peso Pluma",
+    "aliases": [
+      "Doble P"
+    ],
+    "pool": "leo",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "pharrell-williams",
+    "name": "Pharrell Williams",
+    "aliases": [
+      "Pharrell"
+    ],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "pimpinela",
+    "name": "Pimpinela",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "pink-floyd",
+    "name": "Pink Floyd",
+    "aliases": [],
+    "pool": "ambos",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "pitbull",
+    "name": "Pitbull",
+    "aliases": [
+      "Mr. Worldwide"
+    ],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "playboi-carti",
+    "name": "Playboi Carti",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "polo-g",
+    "name": "Polo G",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "polo-montanez",
+    "name": "Polo Montañez",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "poorstacy",
+    "name": "POORSTACY",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "pop-smoke",
+    "name": "Pop Smoke",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "post-malone",
+    "name": "Post Malone",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "pouya",
+    "name": "Pouya",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "prince",
+    "name": "Prince",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "proyecto-uno",
+    "name": "Proyecto Uno",
+    "aliases": [
+      "Proyecto 1"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "pusha-t",
+    "name": "Pusha T",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "quadeca",
+    "name": "Quadeca",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "quavo",
+    "name": "Quavo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "queen",
+    "name": "Queen",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "r3hab",
+    "name": "R3HAB",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "radiohead",
+    "name": "Radiohead",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "rae-sremmurd",
+    "name": "Rae Sremmurd",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ramon-ayala",
+    "name": "Ramón Ayala",
+    "aliases": [
+      "Ramón Ayala y Sus Bravos del Norte"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "raphael",
+    "name": "Raphael",
+    "aliases": [
+      "Rafael"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "rauw-alejandro",
+    "name": "Rauw Alejandro",
+    "aliases": [],
+    "pool": "ambos",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "rbd",
+    "name": "RBD",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "reik",
+    "name": "Reik",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "rex-orange-county",
+    "name": "Rex Orange County",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "rey-ruiz",
+    "name": "Rey Ruiz",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "reyli-barba",
+    "name": "Reyli Barba",
+    "aliases": [
+      "Reyli"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "ricardo-arjona",
+    "name": "Ricardo Arjona",
+    "aliases": [
+      "Arjona"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "rich-brian",
+    "name": "Rich Brian",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "rich-the-kid",
+    "name": "Rich The Kid",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "rick-ross",
+    "name": "Rick Ross",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ricky-martin",
+    "name": "Ricky Martin",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "rio-roma",
+    "name": "Río Roma",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2010s"
+    ]
+  },
+  {
+    "id": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "rocio-durcal",
+    "name": "Rocío Dúrcal",
+    "aliases": [
+      "La Española Más Mexicana"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "rod-stewart",
+    "name": "Rod Stewart",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "roddy-ricch",
+    "name": "Roddy Ricch",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "romeo-santos",
+    "name": "Romeo Santos",
+    "aliases": [
+      "El Rey de la Bachata"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ruben-blades",
+    "name": "Rubén Blades",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "saba",
+    "name": "Saba",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sampha",
+    "name": "Sampha",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sandoval",
+    "name": "Sandoval",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "santa-fe-klan",
+    "name": "Santa Fe Klan",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "hiphop_rap",
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "santana",
+    "name": "Santana",
+    "aliases": [
+      "Carlos Santana"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "schoolboy-q",
+    "name": "ScHoolboy Q",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "scorpions",
+    "name": "Scorpions",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "sebastian-yatra",
+    "name": "Sebastián Yatra",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "selena",
+    "name": "Selena",
+    "aliases": [
+      "Selena Quintanilla",
+      "La Reina del Tex-Mex"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano",
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "shakewell",
+    "name": "Shakewell",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "shakira",
+    "name": "Shakira",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sheck-wes",
+    "name": "Sheck Wes",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "shotgun-willy",
+    "name": "Shotgun Willy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sin-bandera",
+    "name": "Sin Bandera",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "skepta",
+    "name": "Skepta",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ski-mask-the-slump-god",
+    "name": "Ski Mask The Slump God",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "skrillex",
+    "name": "Skrillex",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sky-rompiendo",
+    "name": "Sky Rompiendo",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "slowthai",
+    "name": "slowthai",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "smokepurpp",
+    "name": "Smokepurpp",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "snoop-dogg",
+    "name": "Snoop Dogg",
+    "aliases": [
+      "Snoop"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "soda-stereo",
+    "name": "Soda Stereo",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "son-by-four",
+    "name": "Son By Four",
+    "aliases": [
+      "Son by 4"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "salsa_tropical"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "steve-lacy",
+    "name": "Steve Lacy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "swae-lee",
+    "name": "Swae Lee",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "sza",
+    "name": "SZA",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tainy",
+    "name": "Tainy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tame-impala",
+    "name": "Tame Impala",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tatiana",
+    "name": "Tatiana",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "teezo-touchdown",
+    "name": "Teezo Touchdown",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tems",
+    "name": "Tems",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "that-mexican-ot",
+    "name": "That Mexican OT",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-alchemist",
+    "name": "The Alchemist",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-beatles",
+    "name": "The Beatles",
+    "aliases": [
+      "Beatles"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "50s-60s"
+    ]
+  },
+  {
+    "id": "the-cranberries",
+    "name": "The Cranberries",
+    "aliases": [
+      "Cranberries"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "the-doors",
+    "name": "The Doors",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "50s-60s",
+      "70s"
+    ]
+  },
+  {
+    "id": "the-kid-laroi",
+    "name": "The Kid LAROI",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-marias",
+    "name": "The Marías",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-outfield",
+    "name": "The Outfield",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s"
+    ]
+  },
+  {
+    "id": "the-police",
+    "name": "The Police",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s"
+    ]
+  },
+  {
+    "id": "the-strokes",
+    "name": "The Strokes",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-weeknd",
+    "name": "The Weeknd",
+    "aliases": [
+      "Abel Tesfaye"
+    ],
+    "pool": "ambos",
+    "genres": [
+      "rnb_indie_electronica",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "the-dream",
+    "name": "The-Dream",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "tiesto",
+    "name": "Tiësto",
+    "aliases": [
+      "Tiesto"
+    ],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "timbiriche",
+    "name": "Timbiriche",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "timmy-trumpet",
+    "name": "Timmy Trumpet",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tina-turner",
+    "name": "Tina Turner",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "tito-double-p",
+    "name": "Tito Double P",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "tito-nieves",
+    "name": "Tito Nieves",
+    "aliases": [
+      "El Pavarotti de la Salsa"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "tokyo-s-revenge",
+    "name": "TOKYO’S REVENGE",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tory-lanez",
+    "name": "Tory Lanez",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "transmetal",
+    "name": "Transmetal",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_es",
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "travis-barker",
+    "name": "Travis Barker",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico",
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "travis-scott",
+    "name": "Travis Scott",
+    "aliases": [
+      "La Flame"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "trippie-redd",
+    "name": "Trippie Redd",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "twenty-one-pilots",
+    "name": "Twenty One Pilots",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rock_metal_clasico",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "twista",
+    "name": "Twista",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ty-dolla-ign",
+    "name": "Ty Dolla $ign",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "tyler-the-creator",
+    "name": "Tyler, The Creator",
+    "aliases": [
+      "Tyler the Creator",
+      "Tyler"
+    ],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "u2",
+    "name": "U2",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "rock_metal_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "valentin-elizalde",
+    "name": "Valentín Elizalde",
+    "aliases": [
+      "El Gallo de Oro"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "vicente-fernandez",
+    "name": "Vicente Fernández",
+    "aliases": [
+      "Chente",
+      "El Charro de Huentitán"
+    ],
+    "pool": "papas",
+    "genres": [
+      "regional_mexicano"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "victor-garcia",
+    "name": "Víctor García",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "2000s"
+    ]
+  },
+  {
+    "id": "victor-manuelle",
+    "name": "Víctor Manuelle",
+    "aliases": [
+      "Victor Manuel"
+    ],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "90s",
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "vikki-carr",
+    "name": "Vikki Carr",
+    "aliases": [
+      "Vicky Carr"
+    ],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "70s",
+      "80s"
+    ]
+  },
+  {
+    "id": "vilma-palma-e-vampiros",
+    "name": "Vilma Palma e Vampiros",
+    "aliases": [
+      "Vilma Palma",
+      "Vilma Palma y Vampiros"
+    ],
+    "pool": "papas",
+    "genres": [
+      "rock_es"
+    ],
+    "decades": [
+      "90s"
+    ]
+  },
+  {
+    "id": "vince-staples",
+    "name": "Vince Staples",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "westlife",
+    "name": "Westlife",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "westside-gunn",
+    "name": "Westside Gunn",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "whitney-houston",
+    "name": "Whitney Houston",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "will-smith",
+    "name": "Will Smith",
+    "aliases": [
+      "The Fresh Prince"
+    ],
+    "pool": "papas",
+    "genres": [
+      "hiphop_rap",
+      "pop_disco_clasico"
+    ],
+    "decades": [
+      "90s",
+      "2000s"
+    ]
+  },
+  {
+    "id": "willie-colon",
+    "name": "Willie Colón",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "70s",
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "willie-gonzalez",
+    "name": "Willie González",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "salsa_tropical"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "willow",
+    "name": "WILLOW",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "wisin-yandel",
+    "name": "Wisin & Yandel",
+    "aliases": [
+      "Wisin y Yandel"
+    ],
+    "pool": "papas",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  },
+  {
+    "id": "xxxtentacion",
+    "name": "XXXTENTACION",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "ybn-nahmir",
+    "name": "YBN Nahmir",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "yeat",
+    "name": "Yeat",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "yebba",
+    "name": "Yebba",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "ynw-melly",
+    "name": "YNW Melly",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "young-miko",
+    "name": "Young Miko",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "reggaeton_urbano"
+    ],
+    "decades": [
+      "2020s"
+    ]
+  },
+  {
+    "id": "young-nudy",
+    "name": "Young Nudy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "young-stoner-life",
+    "name": "Young Stoner Life",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "young-thug",
+    "name": "Young Thug",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "youngboy-never-broke-again",
+    "name": "YoungBoy Never Broke Again",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "yung-gravy",
+    "name": "Yung Gravy",
+    "aliases": [],
+    "pool": "leo",
+    "genres": [
+      "hiphop_rap"
+    ],
+    "decades": [
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "yuri",
+    "name": "Yuri",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es"
+    ],
+    "decades": [
+      "80s",
+      "90s"
+    ]
+  },
+  {
+    "id": "yuridia",
+    "name": "Yuridia",
+    "aliases": [],
+    "pool": "papas",
+    "genres": [
+      "pop_balada_es",
+      "regional_mexicano"
+    ],
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ]
+  },
+  {
+    "id": "zoe",
+    "name": "Zoé",
+    "aliases": [],
+    "pool": "ambos",
+    "genres": [
+      "rock_es",
+      "rnb_indie_electronica"
+    ],
+    "decades": [
+      "2000s",
+      "2010s"
+    ]
+  }
+]

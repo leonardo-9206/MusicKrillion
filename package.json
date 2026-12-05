@@ -1,0 +1,25 @@
+{
+  "name": "musickrillion-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MusicKrillion — Juego web de trivia musical y respuestas raras estilo Krillion",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @musickrillion/backend --filter @musickrillion/frontend dev",
+    "dev:backend": "pnpm --filter @musickrillion/backend dev",
+    "dev:frontend": "pnpm --filter @musickrillion/frontend dev",
+    "build": "pnpm --filter @musickrillion/shared build && pnpm --filter @musickrillion/backend build && pnpm --filter @musickrillion/frontend build",
+    "build:vercel": "pnpm --filter @musickrillion/shared build && pnpm --filter @musickrillion/backend build && pnpm --filter @musickrillion/frontend build",
+    "test": "pnpm --filter @musickrillion/backend test",
+    "typecheck": "pnpm -r typecheck",
+    "catalog:curate": "tsx scripts/curate-artists.ts",
+    "catalog:enrich": "tsx scripts/enrich-catalog.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

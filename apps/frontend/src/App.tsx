@@ -1,0 +1,169 @@
+import { useEffect, useState } from 'react';
+import type {
+  CatalogStatsResponse,
+  StartGameRequest,
+  StartGameResponse,
+} from '@musickrillion/shared';
+import { Header } from './components/Header';
+import { HowToPlayModal } from './components/HowToPlayModal';
+import { StatsModal } from './components/StatsModal';
+import { HomeView } from './features/home/HomeView';
+import {
+  KrillionGameView,
+  type KrillionRoundRecord,
+} from './features/krillion/KrillionGameView';
+import { ResultsView } from './features/results/ResultsView';
+import {
+  TriviaGameView,
+  type TriviaRoundRecord,
+} from './features/trivia/TriviaGameView';
+import { apiStartGame, fetchCatalogStats } from './services/apiClient';
+import {
+  loadPlayerStats,
+  recordGameResult,
+  type PlayerStats,
+} from './services/storage';
+
+type Screen = 'home' | 'playing' | 'results';
+
+export function App() {
+  const [screen, setScreen] = useState<Screen>('home');
+  const [catalogStats, setCatalogStats] = useState<CatalogStatsResponse | null>(null);
+  const [playerStats, setPlayerStats] = useState<PlayerStats>(() => loadPlayerStats());
+
+  const [lastRequest, setLastRequest] = useState<StartGameRequest | null>(null);
+  const [session, setSession] = useState<StartGameResponse | null>(null);
+  const [krillionRecords, setKrillionRecords] = useState<KrillionRoundRecord[]>([]);
+  const [triviaRecords, setTriviaRecords] = useState<TriviaRoundRecord[]>([]);
+
+  const [loadingGame, setLoadingGame] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
+  const [showStatsModal, setShowStatsModal] = useState(false);
+  const [showHelpModal, setShowHelpModal] = useState(false);
+
+  useEffect(() => {
+    fetchCatalogStats()
+      .then(setCatalogStats)
+      .catch(() => {
+        // Non-blocking: home still renders cleanly
+      });
+  }, []);
+
+  const handleStartGame = async (req: StartGameRequest) => {
+    setLoadingGame(true);
+    setErrorMessage(null);
+    try {
+      const res = await apiStartGame(req);
+      setLastRequest(req);
+      setSession(res);
+      setKrillionRecords([]);
+      setTriviaRecords([]);
+      setScreen('playing');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err: any) {
+      setErrorMessage(err?.message || 'No se pudo iniciar la partida.');
+    } finally {
+      setLoadingGame(false);
+    }
+  };
+
+  const handleFinishKrillion = (records: KrillionRoundRecord[]) => {
+    setKrillionRecords(records);
+    if (session) {
+      const score = records.reduce((s, r) => s + r.result.points, 0);
+      const depthMeters = records.reduce((s, r) => s + r.result.depthMeters, 0);
+      const updated = recordGameResult({
+        date: session.dailyDate || new Date().toISOString().slice(0, 10),
+        mode: 'krillion',
+        isDaily: session.isDaily,
+        pool: session.filters.pool,
+        score,
+        maxScore: session.maxPoints,
+        depthMeters,
+      });
+      setPlayerStats(updated);
+    }
+    setScreen('results');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleFinishTrivia = (records: TriviaRoundRecord[]) => {
+    setTriviaRecords(records);
+    if (session) {
+      const score = records.reduce((s, r) => s + r.result.points, 0);
+      const updated = recordGameResult({
+        date: session.dailyDate || new Date().toISOString().slice(0, 10),
+        mode: 'trivia',
+        isDaily: session.isDaily,
+        pool: session.filters.pool,
+        score,
+        maxScore: session.maxPoints,
+      });
+      setPlayerStats(updated);
+    }
+    setScreen('results');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handlePlayAgain = () => {
+    if (!lastRequest) {
+      setScreen('home');
+      return;
+    }
+    // Replay with fresh random seed (if previous was daily, switch to unlimited with same filters)
+    void handleStartGame({ ...lastRequest, isDaily: false });
+  };
+
+  const handleGoHome = () => {
+    setScreen('home');
+    setSession(null);
+    setErrorMessage(null);
+  };
+
+  return (
+    <div className="app-shell">
+      <Header
+        inGame={screen !== 'home'}
+        onGoHome={handleGoHome}
+        onOpenStats={() => setShowStatsModal(true)}
+        onOpenHelp={() => setShowHelpModal(true)}
+      />
+
+      {screen === 'home' && (
+        <HomeView
+          stats={catalogStats}
+          loadingGame={loadingGame}
+          errorMessage={errorMessage}
+          onStartGame={(req) => void handleStartGame(req)}
+        />
+      )}
+
+      {screen === 'playing' && session && session.mode === 'krillion' && (
+        <KrillionGameView session={session} onFinish={handleFinishKrillion} />
+      )}
+
+      {screen === 'playing' && session && session.mode === 'trivia' && (
+        <TriviaGameView session={session} onFinish={handleFinishTrivia} />
+      )}
+
+      {screen === 'results' && session && (
+        <ResultsView
+          session={session}
+          krillionRecords={session.mode === 'krillion' ? krillionRecords : undefined}
+          triviaRecords={session.mode === 'trivia' ? triviaRecords : undefined}
+          onPlayAgain={handlePlayAgain}
+          onGoHome={handleGoHome}
+        />
+      )}
+
+      {showStatsModal && (
+        <StatsModal stats={playerStats} onClose={() => setShowStatsModal(false)} />
+      )}
+
+      {showHelpModal && <HowToPlayModal onClose={() => setShowHelpModal(false)} />}
+    </div>
+  );
+}
+
+export default App;
