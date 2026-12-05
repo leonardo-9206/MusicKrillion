@@ -1315,3 +1315,996 @@
   text-decoration: line-through;
   text-decoration-color: hsla(8, 78%, 58%, 0.55);
 }
+
+/* ==================== OPTION A: PIXEL-ART OCEANIC MUSICAL ==================== */
+.pixel-font {
+  font-family: var(--font-pixel);
+  letter-spacing: 0.02em;
+}
+
+.icon-pill-btn.is-sfx-on {
+  color: var(--teal-bright);
+  border-color: hsla(172, 72%, 44%, 0.35);
+}
+
+.pixel-panel {
+  background: linear-gradient(180deg, hsl(212, 44%, 13%), hsl(214, 46%, 10%));
+  border: 2px solid hsla(198, 50%, 58%, 0.24);
+  box-shadow:
+    inset 0 0 0 2px hsla(212, 60%, 4%, 0.72),
+    0 18px 40px -16px hsla(215, 78%, 2%, 0.85);
+}
+
+.pixel-input {
+  border-width: 2px;
+  border-color: hsla(172, 62%, 48%, 0.45);
+  background: hsl(204, 46%, 12%);
+}
+
+.pixel-input:focus {
+  border-color: var(--teal-bright);
+  box-shadow: 0 0 0 3px hsla(172, 72%, 44%, 0.18);
+}
+
+/* Home Pixel Ocean Banner */
+.pixel-home-banner {
+  position: relative;
+  height: 146px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 22px;
+  border: 2px solid hsla(198, 50%, 58%, 0.22);
+  background: linear-gradient(180deg, #0d4354 0%, #092c3f 55%, #071d2d 100%);
+  box-shadow: var(--shadow-card);
+}
+
+.pixel-surface-sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 16px;
+  background: linear-gradient(90deg, #d9822b 0%, #f5aa29 48%, #e08d28 100%);
+  z-index: 2;
+}
+
+.pixel-surface-line {
+  position: absolute;
+  top: 15px;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: repeating-linear-gradient(
+    90deg,
+    #38bdf8 0 18px,
+    #2dd4bf 18px 36px,
+    #14b8a6 36px 48px
+  );
+  z-index: 3;
+}
+
+.pixel-banner-creatures,
+.pixel-banner-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.banner-sprite,
+.ocean-sprite {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  filter: drop-shadow(0 6px 12px hsla(212, 80%, 3%, 0.45));
+}
+
+/* Krillion Split Stage (Desktop: Ocean Dive Left + Pixel Card Right) */
+.krillion-split-stage {
+  display: grid;
+  grid-template-columns: minmax(290px, 370px) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.krillion-play-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Live Animated Pixel Ocean Dive Stage */
+.pixel-ocean-stage {
+  position: relative;
+  min-height: 560px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid hsla(198, 50%, 58%, 0.25);
+  background: linear-gradient(
+    180deg,
+    #0e4959 0%,
+    #0b3749 22%,
+    #082538 52%,
+    #051727 80%,
+    #030e19 100%
+  );
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.pixel-trench-silhouettes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(125deg, hsla(212, 58%, 5%, 0.55) 0%, transparent 32%),
+    linear-gradient(245deg, hsla(212, 58%, 5%, 0.52) 0%, transparent 34%);
+}
+
+/* Left Vertical 0m - 7000m Depth Ruler */
+.pixel-depth-ruler {
+  position: absolute;
+  top: 24px;
+  bottom: 52px;
+  left: 10px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-left: 12px;
+}
+
+.ruler-rail {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 6px;
+  background: hsla(210, 40%, 10%, 0.72);
+  border: 1px solid hsla(40, 80%, 62%, 0.28);
+  overflow: hidden;
+}
+
+.ruler-rail-fill {
+  width: 100%;
+  background: linear-gradient(180deg, #f59e0b 0%, #fbbf24 45%, #2dd4bf 100%);
+}
+
+.ruler-tick {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ruler-dash {
+  width: 7px;
+  height: 2px;
+  background: hsla(40, 75%, 64%, 0.55);
+}
+
+.ruler-label {
+  font-family: var(--font-pixel);
+  font-size: 0.66rem;
+  color: hsla(42, 78%, 74%, 0.78);
+  text-shadow: 0 1px 3px hsla(215, 70%, 3%, 0.9);
+}
+
+.ruler-tick.is-reached .ruler-dash {
+  background: var(--teal-bright);
+  width: 10px;
+}
+
+.ruler-tick.is-reached .ruler-label {
+  color: var(--teal-bright);
+}
+
+.ocean-ambient-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.pixel-diver-anchor {
+  position: absolute;
+  left: 48%;
+  transform: translate(-50%, -50%);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.diver-group {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  filter: drop-shadow(0 8px 16px hsla(212, 85%, 3%, 0.65));
+}
+
+.pixel-buddy-float {
+  margin-left: -10px;
+  margin-top: 22px;
+  animation: buddyBob 2.4s ease-in-out infinite;
+}
+
+.diver-bubbles {
+  position: relative;
+  width: 80px;
+  height: 46px;
+  margin-bottom: -10px;
+}
+
+.px-bubble {
+  position: absolute;
+  bottom: 0;
+  width: 7px;
+  height: 7px;
+  border: 2px solid #99f6e4;
+  background: hsla(172, 84%, 72%, 0.25);
+  animation: bubbleRise 2.8s ease-in infinite;
+}
+
+.pixel-burst-ring {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  border: 4px dashed #fcd34d;
+  border-radius: 50%;
+  box-shadow: 0 0 28px hsla(42, 96%, 60%, 0.65);
+}
+
+.ocean-depth-footer {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 10px;
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: hsla(214, 54%, 7%, 0.84);
+  border: 1px solid hsla(172, 72%, 44%, 0.3);
+}
+
+.ocean-depth-meters {
+  font-family: var(--font-pixel);
+  font-size: 0.86rem;
+  color: var(--teal-bright);
+}
+
+.ocean-depth-zone {
+  font-family: var(--font-pixel);
+  font-size: 0.66rem;
+  color: var(--amber-bright);
+}
+
+/* Krillion Card + Option A Vertical TIEMPO Bar */
+.krillion-card-with-timer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 68px;
+  gap: 18px;
+  align-items: stretch;
+  flex: 1;
+}
+
+.krillion-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.v-timer-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border-subtle);
+}
+
+.v-timer-label {
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  color: var(--teal-bright);
+}
+
+.v-timer-sec {
+  font-family: var(--font-pixel);
+  font-size: 0.96rem;
+  color: var(--amber-bright);
+  line-height: 1;
+}
+
+.v-timer-wrap.is-danger .v-timer-sec {
+  color: var(--coral);
+  animation: timerBlink 0.55s ease-in-out infinite alternate;
+}
+
+.v-timer-tube {
+  flex: 1;
+  width: 28px;
+  min-height: 180px;
+  border-radius: 8px;
+  padding: 3px;
+  background: hsl(214, 52%, 7%);
+  border: 2px solid hsla(198, 52%, 62%, 0.42);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.v-timer-fill {
+  width: 100%;
+  height: var(--timer-pct, 100%);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #e26d4f 0%, #f5a623 50%, #39c0ad 100%);
+  transition: height 110ms linear, width 110ms linear;
+}
+
+/* Golden Krill Medal Reveal inside Card */
+.krillion-medal-hero {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.medal-coin-slot {
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 14px hsla(42, 95%, 56%, 0.55));
+}
+
+.medal-hero-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.medal-matched-text {
+  font-size: 1.02rem;
+  color: var(--ink-primary);
+}
+
+.medal-matched-extra {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+/* Spinning Pixel Vinyl Play Button in Trivia AudioClipPlayer */
+.play-vinyl-btn {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.play-vinyl-btn:hover:not(:disabled) {
+  transform: scale(1.06);
+}
+
+.vinyl-disc-bg {
+  width: 64px;
+  height: 64px;
+}
+
+.play-vinyl-btn.is-spinning .vinyl-disc-bg {
+  animation: spinAnim 2.4s linear infinite;
+}
+
+.vinyl-play-overlay {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: hsla(172, 74%, 44%, 0.94);
+  color: hsl(212, 55%, 7%);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 2px 10px hsla(215, 70%, 2%, 0.65);
+}
+
+/* Unlockable Diving Buddies Grid in Stats Modal */
+.buddy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.buddy-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  padding: 12px 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-trench);
+  border: 1.5px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.buddy-card:hover:not(:disabled) {
+  border-color: var(--teal);
+  background: var(--bg-surface-hover);
+}
+
+.buddy-card.is-selected {
+  border-color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.buddy-card.is-locked {
+  opacity: 0.56;
+  cursor: not-allowed;
+}
+
+.buddy-card strong {
+  font-size: 0.88rem;
+  color: var(--ink-primary);
+}
+
+.buddy-card small {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  line-height: 1.3;
+}
+
+.buddy-sprite-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+}
+
+.buddy-card.is-locked .buddy-sprite-wrap svg {
+  filter: grayscale(1) brightness(0.6);
+}
+
+.buddy-lock-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-medium);
+  display: grid;
+  place-items: center;
+  color: var(--amber-bright);
+}
+
+.results-pixel-emblem {
+  filter: drop-shadow(0 0 18px hsla(42, 95%, 56%, 0.4));
+  margin-bottom: 4px;
+}
+
+/* Keyframe Animations */
+.bob-slow {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+.bob-med {
+  animation: floatMed 3.6s ease-in-out infinite;
+}
+
+.bob-diver {
+  animation: diverBob 3s ease-in-out infinite;
+}
+
+.fish-swim {
+  animation: fishDrift 6.5s ease-in-out infinite;
+}
+
+.fish-swim-rev {
+  animation: fishDriftRev 7.5s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes floatMed {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+  50% { transform: translateY(-12px) rotate(1.5deg); }
+}
+
+@keyframes diverBob {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes buddyBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes fishDrift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-18px); }
+}
+
+@keyframes fishDriftRev {
+  0%, 100% { transform: translateX(0) scaleX(-1); }
+  50% { transform: translateX(18px) scaleX(-1); }
+}
+
+@keyframes bubbleRise {
+  0% { transform: translateY(0) scale(0.8); opacity: 0; }
+  20% { opacity: 0.9; }
+  100% { transform: translateY(-48px) scale(1.1); opacity: 0; }
+}
+
+@keyframes timerBlink {
+  from { opacity: 1; }
+  to { opacity: 0.45; }
+}
+
+/* Responsive: Stack pixel ocean cleanly above card on tablet/mobile */
+@media (max-width: 900px) {
+  .krillion-split-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .pixel-ocean-stage {
+    min-height: 220px;
+  }
+
+  .pixel-depth-ruler {
+    top: 22px;
+    bottom: 44px;
+  }
+
+  .ruler-tick:nth-child(even) .ruler-label {
+    display: none;
+  }
+
+  .krillion-card-with-timer {
+    grid-template-columns: 1fr;
+  }
+
+  .v-timer-wrap {
+    flex-direction: row;
+    padding-left: 0;
+    padding-top: 12px;
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .v-timer-tube {
+    min-height: 14px;
+    height: 14px;
+    width: auto;
+    flex: 1;
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .v-timer-fill {
+    height: 100%;
+    width: var(--timer-pct, 100%);
+    background: linear-gradient(90deg, #39c0ad 0%, #f5a623 65%, #e26d4f 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bob-slow,
+  .bob-med,
+  .bob-diver,
+  .fish-swim,
+  .fish-swim-rev,
+  .px-bubble,
+  .pixel-buddy-float,
+  .play-vinyl-btn.is-spinning .vinyl-disc-bg {
+    animation: none !important;
+  }
+}
+
+/* ==================== DEDICATED MOBILE OPTIMIZATION (<= 640px) ==================== */
+@media (max-width: 640px) {
+  .app-shell,
+  .app-shell.is-wide-stage {
+    padding: 0 12px calc(36px + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Single-row sleek mobile header */
+  .top-header {
+    padding: 12px 0;
+    margin-bottom: 16px;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .brand-mark svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand-title {
+    font-size: 1.06rem;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .icon-pill-btn {
+    height: 36px;
+    padding: 0 10px;
+    font-size: 0.78rem;
+    gap: 5px;
+  }
+
+  .icon-pill-btn span {
+    display: none;
+  }
+
+  .icon-pill-btn#btn-toggle-sfx span {
+    display: inline;
+    font-size: 0.7rem;
+  }
+
+  /* Compact Home Pixel Ocean Banner */
+  .pixel-home-banner {
+    height: 104px;
+    border-radius: var(--radius-md);
+    margin-bottom: 14px;
+  }
+
+  .banner-sprite {
+    transform: scale(0.72);
+    transform-origin: center;
+  }
+
+  .home-hero {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .home-hero h1 {
+    font-size: 1.68rem;
+  }
+
+  .home-hero p {
+    font-size: 0.92rem;
+  }
+
+  /* Daily Banner */
+  .daily-banner {
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .daily-banner > div:last-child {
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .daily-banner .btn {
+    padding: 0 12px;
+    font-size: 0.86rem;
+    min-height: 44px;
+  }
+
+  /* Mode Cards */
+  .mode-grid {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .mode-card {
+    padding: 15px 16px;
+    border-radius: var(--radius-md);
+    gap: 7px;
+  }
+
+  .mode-card h3 {
+    font-size: 1.12rem;
+  }
+
+  .mode-card p {
+    font-size: 0.86rem;
+  }
+
+  /* Config Panel */
+  .panel {
+    padding: 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .config-section {
+    gap: 16px;
+  }
+
+  /* Keep pool selector crisp 3-col on phone */
+  .segment-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .segment-btn {
+    padding: 10px 6px;
+    font-size: 0.82rem;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .segment-btn small {
+    font-size: 0.68rem;
+    line-height: 1.2;
+  }
+
+  /* Prevent iOS Safari zoom on inputs & selects */
+  .select-input,
+  .text-input {
+    font-size: 16px;
+    min-height: 46px;
+  }
+
+  .chip-btn {
+    padding: 8px 11px;
+    font-size: 0.82rem;
+  }
+
+  .launch-bar .btn-lg {
+    width: 100%;
+    min-height: 50px;
+    font-size: 0.98rem;
+  }
+
+  /* Krillion Mobile Stage: compact ocean window + timer at top of card */
+  .krillion-split-stage {
+    gap: 12px;
+  }
+
+  .pixel-ocean-stage {
+    min-height: 164px;
+    height: 164px;
+    border-radius: var(--radius-md);
+  }
+
+  .pixel-surface-sky {
+    height: 11px;
+  }
+
+  .pixel-surface-line {
+    top: 10px;
+    height: 4px;
+  }
+
+  .pixel-depth-ruler {
+    top: 18px;
+    bottom: 38px;
+    left: 8px;
+    padding-left: 10px;
+  }
+
+  .ruler-label {
+    font-size: 0.56rem;
+  }
+
+  .diver-group {
+    transform: scale(0.72);
+    transform-origin: center;
+  }
+
+  .ocean-sprite {
+    transform: scale(0.7);
+    transform-origin: center;
+  }
+
+  .ocean-depth-footer {
+    left: 8px;
+    right: 8px;
+    bottom: 6px;
+    padding: 5px 10px;
+  }
+
+  .ocean-depth-meters {
+    font-size: 0.76rem;
+  }
+
+  .ocean-depth-zone {
+    font-size: 0.58rem;
+  }
+
+  .game-hud {
+    margin-bottom: 10px;
+  }
+
+  .hud-badge {
+    padding: 5px 9px;
+    font-size: 0.74rem;
+  }
+
+  /* Put mobile horizontal timer ABOVE the prompt so it stays visible above keyboard */
+  .krillion-card-with-timer {
+    gap: 12px;
+  }
+
+  .v-timer-wrap {
+    order: -1;
+    border-top: none;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-top: 0;
+    padding-bottom: 10px;
+    gap: 8px;
+  }
+
+  .v-timer-label {
+    font-size: 0.58rem;
+  }
+
+  .v-timer-sec {
+    font-size: 0.84rem;
+  }
+
+  .question-header-row {
+    gap: 12px;
+  }
+
+  .artist-avatar {
+    width: 48px;
+    height: 48px;
+  }
+
+  .question-prompt {
+    font-size: 1.24rem;
+  }
+
+  .question-hint {
+    font-size: 0.84rem;
+  }
+
+  /* Mobile Krillion answer form: full-width input on top, Enviar + Pasar side-by-side */
+  .answer-form {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 8px;
+  }
+
+  .answer-form .text-input {
+    grid-column: 1 / -1;
+    min-height: 48px;
+    font-size: 16px;
+    padding: 0 14px;
+  }
+
+  .answer-form .btn {
+    min-height: 46px;
+    padding: 0 14px;
+    font-size: 0.92rem;
+  }
+
+  .krillion-medal-hero {
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .medal-coin-slot svg {
+    width: 46px;
+    height: 46px;
+  }
+
+  .reveal-box {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  /* Trivia Mobile Audio & Cover */
+  .audio-player-box {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .play-vinyl-btn {
+    width: 58px;
+    height: 58px;
+  }
+
+  .vinyl-disc-bg {
+    width: 54px;
+    height: 54px;
+  }
+
+  .wave-bars {
+    height: 28px;
+    gap: 3px;
+  }
+
+  .audio-progress-meta {
+    font-size: 0.72rem;
+  }
+
+  .stage-btn {
+    padding: 8px 4px;
+    font-size: 0.78rem;
+  }
+
+  .cover-frame {
+    width: 156px;
+    height: 156px;
+  }
+
+  .choice-btn {
+    padding: 13px 12px;
+    font-size: 0.9rem;
+    gap: 10px;
+  }
+
+  /* Results & Modals Mobile */
+  .results-hero {
+    padding: 20px 16px;
+  }
+
+  .results-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .results-actions .btn {
+    padding: 0 12px;
+    font-size: 0.86rem;
+    min-height: 44px;
+  }
+
+  .summary-row {
+    padding: 12px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .summary-row-right {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modal-card {
+    padding: 18px;
+    max-height: 90vh;
+  }
+
+  .buddy-grid {
+    gap: 8px;
+  }
+
+  .buddy-card {
+    padding: 10px 8px;
+  }
+}

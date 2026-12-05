@@ -36,6 +36,7 @@
   --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-pixel: 'Silkscreen', 'JetBrains Mono', monospace;
 
   /* Radii & Shadows */
   --radius-sm: 10px;

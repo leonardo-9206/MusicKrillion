@@ -19,8 +19,15 @@ import {
 } from './features/trivia/TriviaGameView';
 import { apiStartGame, fetchCatalogStats } from './services/apiClient';
 import {
+  isSfxEnabled,
+  playBubblePop,
+  setSfxEnabled,
+} from './services/soundEffects';
+import {
   loadPlayerStats,
   recordGameResult,
+  selectDivingBuddy,
+  type DivingBuddyId,
   type PlayerStats,
 } from './services/storage';
 
@@ -30,6 +37,7 @@ export function App() {
   const [screen, setScreen] = useState<Screen>('home');
   const [catalogStats, setCatalogStats] = useState<CatalogStatsResponse | null>(null);
   const [playerStats, setPlayerStats] = useState<PlayerStats>(() => loadPlayerStats());
+  const [sfxOn, setSfxOn] = useState<boolean>(() => isSfxEnabled());
 
   const [lastRequest, setLastRequest] = useState<StartGameRequest | null>(null);
   const [session, setSession] = useState<StartGameResponse | null>(null);
@@ -50,9 +58,22 @@ export function App() {
       });
   }, []);
 
+  const handleToggleSfx = () => {
+    const next = !sfxOn;
+    setSfxOn(next);
+    setSfxEnabled(next);
+    if (next) playBubblePop();
+  };
+
+  const handleSelectBuddy = (buddy: DivingBuddyId) => {
+    playBubblePop();
+    setPlayerStats(selectDivingBuddy(buddy));
+  };
+
   const handleStartGame = async (req: StartGameRequest) => {
     setLoadingGame(true);
     setErrorMessage(null);
+    playBubblePop();
     try {
       const res = await apiStartGame(req);
       setLastRequest(req);
@@ -73,6 +94,9 @@ export function App() {
     if (session) {
       const score = records.reduce((s, r) => s + r.result.points, 0);
       const depthMeters = records.reduce((s, r) => s + r.result.depthMeters, 0);
+      const krillionTierHits = records.filter(
+        (r) => r.result.tier === 'one_in_a_krillion'
+      ).length;
       const updated = recordGameResult({
         date: session.dailyDate || new Date().toISOString().slice(0, 10),
         mode: 'krillion',
@@ -81,6 +105,7 @@ export function App() {
         score,
         maxScore: session.maxPoints,
         depthMeters,
+        krillionTierHits,
       });
       setPlayerStats(updated);
     }
@@ -111,7 +136,6 @@ export function App() {
       setScreen('home');
       return;
     }
-    // Replay with fresh random seed (if previous was daily, switch to unlimited with same filters)
     void handleStartGame({ ...lastRequest, isDaily: false });
   };
 
@@ -121,10 +145,14 @@ export function App() {
     setErrorMessage(null);
   };
 
+  const isWideKrillionStage = screen === 'playing' && session?.mode === 'krillion';
+
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${isWideKrillionStage ? 'is-wide-stage' : ''}`}>
       <Header
         inGame={screen !== 'home'}
+        sfxEnabled={sfxOn}
+        onToggleSfx={handleToggleSfx}
         onGoHome={handleGoHome}
         onOpenStats={() => setShowStatsModal(true)}
         onOpenHelp={() => setShowHelpModal(true)}
@@ -140,7 +168,11 @@ export function App() {
       )}
 
       {screen === 'playing' && session && session.mode === 'krillion' && (
-        <KrillionGameView session={session} onFinish={handleFinishKrillion} />
+        <KrillionGameView
+          session={session}
+          selectedBuddy={playerStats.selectedBuddy}
+          onFinish={handleFinishKrillion}
+        />
       )}
 
       {screen === 'playing' && session && session.mode === 'trivia' && (
@@ -158,7 +190,11 @@ export function App() {
       )}
 
       {showStatsModal && (
-        <StatsModal stats={playerStats} onClose={() => setShowStatsModal(false)} />
+        <StatsModal
+          stats={playerStats}
+          onSelectBuddy={handleSelectBuddy}
+          onClose={() => setShowStatsModal(false)}
+        />
       )}
 
       {showHelpModal && <HowToPlayModal onClose={() => setShowHelpModal(false)} />}

@@ -11,6 +11,7 @@ import { AudioClipPlayer } from '../../components/AudioClipPlayer';
 import { TimerBar } from '../../components/TimerBar';
 import { useCountdown } from '../../hooks/useCountdown';
 import { apiSubmitTriviaAnswer } from '../../services/apiClient';
+import { playTriviaResult } from '../../services/soundEffects';
 
 export interface TriviaRoundRecord {
   question: PublicTriviaQuestion;
@@ -70,6 +71,7 @@ export function TriviaGameView({ session, onFinish }: TriviaGameViewProps) {
           timedOut,
         });
         setCurrentResult(res);
+        playTriviaResult(res.correct);
         setRecords((prev) => [
           ...prev,
           {

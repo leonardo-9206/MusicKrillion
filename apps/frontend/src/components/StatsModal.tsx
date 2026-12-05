@@ -1,17 +1,35 @@
-import { Flame, Trophy, X } from 'lucide-react';
-import type { PlayerStats } from '../services/storage';
+import { Flame, Lock, Trophy, X } from 'lucide-react';
+import {
+  DIVING_BUDDIES,
+  type DivingBuddyId,
+  type PlayerStats,
+} from '../services/storage';
+import {
+  PixelDiverSprite,
+  PixelKrillCoinSprite,
+  PixelOctopusDjSprite,
+  PixelVinylJellyfishSprite,
+} from './PixelSprites';
 
 interface StatsModalProps {
   stats: PlayerStats;
+  onSelectBuddy: (buddy: DivingBuddyId) => void;
   onClose: () => void;
 }
 
-export function StatsModal({ stats, onClose }: StatsModalProps) {
+function BuddyPreview({ id }: { id: DivingBuddyId }) {
+  if (id === 'diver') return <PixelDiverSprite size={44} />;
+  if (id === 'shrimp') return <PixelKrillCoinSprite size={42} />;
+  if (id === 'octopus') return <PixelOctopusDjSprite size={42} />;
+  return <PixelVinylJellyfishSprite size={44} />;
+}
+
+export function StatsModal({ stats, onSelectBuddy, onClose }: StatsModalProps) {
   return (
-    <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Tus récords">
+    <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Tus récords y compañeros">
       <div className="modal-card">
         <div className="modal-head">
-          <h2>Tus Récords</h2>
+          <h2>Tus Récords &amp; Buzos</h2>
           <button type="button" className="modal-close" onClick={onClose} aria-label="Cerrar">
             <X size={18} />
           </button>
@@ -42,11 +60,41 @@ export function StatsModal({ stats, onClose }: StatsModalProps) {
           </div>
         </div>
 
+        <div className="field-group">
+          <span className="field-label">Compañeros de buceo desbloqueables</span>
+          <div className="buddy-grid">
+            {DIVING_BUDDIES.map((buddy) => {
+              const unlocked = buddy.isUnlocked(stats);
+              const selected = stats.selectedBuddy === buddy.id;
+              return (
+                <button
+                  key={buddy.id}
+                  type="button"
+                  disabled={!unlocked}
+                  className={`buddy-card ${selected ? 'is-selected' : ''} ${!unlocked ? 'is-locked' : ''}`}
+                  onClick={() => unlocked && onSelectBuddy(buddy.id)}
+                >
+                  <div className="buddy-sprite-wrap">
+                    <BuddyPreview id={buddy.id} />
+                    {!unlocked && (
+                      <span className="buddy-lock-badge">
+                        <Lock size={12} />
+                      </span>
+                    )}
+                  </div>
+                  <strong>{buddy.name}</strong>
+                  <small>{unlocked ? buddy.description : buddy.unlockRequirement}</small>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         {stats.history.length > 0 ? (
           <div className="field-group">
             <span className="field-label">Partidas recientes</span>
             <div className="summary-list">
-              {stats.history.slice(0, 6).map((h) => (
+              {stats.history.slice(0, 5).map((h) => (
                 <div key={h.id} className="summary-row">
                   <div className="summary-row-left">
                     <span className="summary-answer">
@@ -70,7 +118,7 @@ export function StatsModal({ stats, onClose }: StatsModalProps) {
           </div>
         ) : (
           <p className="results-sub">
-            Juega tu primera partida para empezar a guardar tu historial y racha diaria.
+            Juega tu primera partida para empezar a desbloquear compañeros y guardar tu racha diaria.
           </p>
         )}
       </div>

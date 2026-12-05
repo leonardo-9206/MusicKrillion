@@ -1,13 +1,23 @@
-import { BarChart3, Disc3, HelpCircle, Home } from 'lucide-react';
+import { BarChart3, HelpCircle, Home, Volume2, VolumeX } from 'lucide-react';
+import { PixelVinylDiscSprite } from './PixelSprites';
 
 interface HeaderProps {
   inGame: boolean;
+  sfxEnabled: boolean;
+  onToggleSfx: () => void;
   onGoHome: () => void;
   onOpenStats: () => void;
   onOpenHelp: () => void;
 }
 
-export function Header({ inGame, onGoHome, onOpenStats, onOpenHelp }: HeaderProps) {
+export function Header({
+  inGame,
+  sfxEnabled,
+  onToggleSfx,
+  onGoHome,
+  onOpenStats,
+  onOpenHelp,
+}: HeaderProps) {
   return (
     <header className="top-header">
       <button
@@ -18,7 +28,7 @@ export function Header({ inGame, onGoHome, onOpenStats, onOpenHelp }: HeaderProp
         aria-label="Volver al inicio de MusicKrillion"
       >
         <span className="brand-mark">
-          <Disc3 size={22} />
+          <PixelVinylDiscSprite size={28} />
         </span>
         <span>
           <span className="brand-title">MusicKrillion</span>
@@ -38,6 +48,17 @@ export function Header({ inGame, onGoHome, onOpenStats, onOpenHelp }: HeaderProp
             <span>Inicio</span>
           </button>
         )}
+        <button
+          id="btn-toggle-sfx"
+          type="button"
+          className={`icon-pill-btn ${sfxEnabled ? 'is-sfx-on' : ''}`}
+          onClick={onToggleSfx}
+          title={sfxEnabled ? 'Silenciar efectos de sonido' : 'Activar efectos de sonido'}
+          aria-label={sfxEnabled ? 'Silenciar efectos de sonido' : 'Activar efectos de sonido'}
+        >
+          {sfxEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
+          <span>SFX</span>
+        </button>
         <button
           id="btn-open-help"
           type="button"

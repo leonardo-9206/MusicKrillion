@@ -1,6 +1,8 @@
 import { Loader2, Pause, Play, Plus, Volume2 } from 'lucide-react';
 import { AUDIO_STAGE_POINTS, type AudioUnlockStage } from '@musickrillion/shared';
 import { useAudioSnippet } from '../hooks/useAudioSnippet';
+import { playUnlockChime } from '../services/soundEffects';
+import { PixelVinylDiscSprite } from './PixelSprites';
 
 interface AudioClipPlayerProps {
   clipToken: string;
@@ -41,28 +43,32 @@ export function AudioClipPlayer({
   };
 
   const handleUnlock = (stage: AudioUnlockStage) => {
+    playUnlockChime();
     unlockStage(stage);
     onStageChange(stage);
   };
 
   return (
-    <div className="audio-player-box">
+    <div className="audio-player-box pixel-frame-inner">
       <div className="audio-controls-row">
         <button
           id="btn-audio-play"
           type="button"
-          className="play-circle-btn"
+          className={`play-vinyl-btn ${isPlaying ? 'is-spinning' : ''}`}
           onClick={handleTogglePlay}
           disabled={isLoading}
           aria-label={isPlaying ? 'Pausar fragmento' : 'Reproducir fragmento'}
         >
-          {isLoading ? (
-            <Loader2 size={26} className="spin" />
-          ) : isPlaying ? (
-            <Pause size={26} />
-          ) : (
-            <Play size={26} style={{ marginLeft: 3 }} />
-          )}
+          <PixelVinylDiscSprite size={64} className="vinyl-disc-bg" />
+          <span className="vinyl-play-overlay">
+            {isLoading ? (
+              <Loader2 size={22} className="spin" />
+            ) : isPlaying ? (
+              <Pause size={22} />
+            ) : (
+              <Play size={22} style={{ marginLeft: 2 }} />
+            )}
+          </span>
         </button>
 
         <div className="audio-wave-area">

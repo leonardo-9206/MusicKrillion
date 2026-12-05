@@ -22,6 +22,7 @@ import {
   type TriviaInputStyle,
 } from '@musickrillion/shared';
 import { fetchFilterCount } from '../../services/apiClient';
+import { PixelOceanStage } from '../../components/PixelOceanStage';
 
 interface HomeViewProps {
   stats: CatalogStatsResponse | null;
@@ -93,6 +94,8 @@ export function HomeView({
 
   return (
     <main>
+      <PixelOceanStage depthMeters={0} variant="banner" />
+
       <section className="home-hero">
         <h1>¿Qué tan profundo llega tu oído musical?</h1>
         <p>

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Check, ChevronDown, ChevronUp, Copy, Home, RotateCcw, Share2 } from 'lucide-react';
 import { RARITY_ORDER, RARITY_TIERS, type StartGameResponse } from '@musickrillion/shared';
 import { RarityBadge } from '../../components/RarityBadge';
+import { PixelDiverSprite, PixelKrillCoinSprite } from '../../components/PixelSprites';
 import type { KrillionRoundRecord } from '../krillion/KrillionGameView';
 import type { TriviaRoundRecord } from '../trivia/TriviaGameView';
 
@@ -106,8 +107,12 @@ export function ResultsView({
 
   return (
     <main>
-      <section className="panel results-hero">
-        <span className="daily-kicker">
+      <section className="panel pixel-panel results-hero">
+        <div className="results-pixel-emblem">
+          {isKrillion ? <PixelKrillCoinSprite size={68} /> : <PixelDiverSprite size={68} />}
+        </div>
+
+        <span className="daily-kicker pixel-font">
           {session.isDaily ? `Reto Diario · ${session.dailyDate}` : 'Partida completada'}
         </span>
 
@@ -115,7 +120,7 @@ export function ResultsView({
           {isKrillion ? 'El Hallazgo Final' : 'Resultado de Trivia'}
         </h1>
 
-        <div className="results-score-big">
+        <div className="results-score-big pixel-font">
           {isKrillion
             ? `${totalDepth.toLocaleString('es-MX')} m`
             : `${totalPoints} pts`}
