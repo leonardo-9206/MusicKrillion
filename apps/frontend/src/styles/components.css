@@ -2308,3 +2308,295 @@
     padding: 10px 8px;
   }
 }
+
+/* ==================== FULL-VIEWPORT LIVE PIXEL-ART OCEAN WORLD ==================== */
+.full-ocean-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #030e19;
+}
+
+.ocean-world-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 340vh;
+  will-change: transform;
+  background: linear-gradient(
+    180deg,
+    #135d70 0%,
+    #0e495c 10%,
+    #0b394d 22%,
+    #08293d 38%,
+    #061c2e 55%,
+    #041220 74%,
+    #020912 92%,
+    #06111c 100%
+  );
+}
+
+.world-surface-sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  background: linear-gradient(90deg, #d97c26 0%, #f5aa29 45%, #e59328 100%);
+}
+
+.world-surface-waves {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: repeating-linear-gradient(
+    90deg,
+    #5eead4 0 24px,
+    #2dd4bf 24px 48px,
+    #14b8a6 48px 68px
+  );
+}
+
+.world-sunbeams {
+  position: absolute;
+  top: 26px;
+  left: 0;
+  right: 0;
+  height: 24%;
+  opacity: 0.24;
+  background: repeating-linear-gradient(
+    108deg,
+    transparent 0 7%,
+    hsla(176, 82%, 68%, 0.4) 7% 11%,
+    transparent 11% 22%
+  );
+  mask-image: linear-gradient(180deg, black 0%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, black 0%, transparent 100%);
+}
+
+/* Stepped pixel-art trench cliffs framing left & right edges */
+.world-reef-left,
+.world-reef-right {
+  position: absolute;
+  top: 26px;
+  bottom: 0;
+  width: 110px;
+  opacity: 0.45;
+}
+
+.world-reef-left {
+  left: 0;
+  background: linear-gradient(90deg, #020a13 0%, transparent 100%);
+}
+
+.world-reef-right {
+  right: 0;
+  background: linear-gradient(270deg, #020a13 0%, transparent 100%);
+}
+
+.world-krillion-floor {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 9%;
+  background: radial-gradient(
+    ellipse 70% 80% at 50% 100%,
+    hsla(40, 92%, 52%, 0.22),
+    transparent 75%
+  );
+}
+
+.world-sprite {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  opacity: 0.88;
+  filter: drop-shadow(0 8px 16px hsla(215, 80%, 2%, 0.55));
+}
+
+.world-plankton-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.px-sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  animation: sparklePulse 3.2s ease-in-out infinite alternate;
+}
+
+.px-sparkle.is-teal {
+  background: #5eead4;
+  box-shadow: 0 0 12px #2dd4bf;
+}
+
+.px-sparkle.is-amber {
+  background: #fde047;
+  box-shadow: 0 0 14px #f59e0b;
+}
+
+.screen-bubbles-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Left-Edge Full-Height 0m - 7000m Depth Ruler on Desktop */
+.viewport-depth-ruler {
+  position: fixed;
+  top: 88px;
+  bottom: 32px;
+  left: 20px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-left: 14px;
+}
+
+/* Live Swimming Pixel Diver in Left Ocean Lane on Desktop */
+.viewport-diver-anchor {
+  position: fixed;
+  left: 148px;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.diver-depth-tag {
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: hsla(214, 56%, 7%, 0.88);
+  border: 1px solid hsla(172, 74%, 46%, 0.45);
+  color: var(--teal-bright);
+  font-size: 0.76rem;
+  box-shadow: 0 6px 14px hsla(215, 80%, 2%, 0.65);
+}
+
+.floating-music-note {
+  position: absolute;
+  bottom: 4px;
+  animation: noteFloat 2.8s ease-out infinite;
+}
+
+@keyframes noteFloat {
+  0% { transform: translateY(0) scale(0.85); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-44px) translateX(8px) scale(1.1); opacity: 0; }
+}
+
+@keyframes sparklePulse {
+  from { opacity: 0.25; transform: scale(0.85); }
+  to { opacity: 0.95; transform: scale(1.2); }
+}
+
+.whale-glide {
+  animation: whaleDrift 14s ease-in-out infinite;
+}
+
+@keyframes whaleDrift {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(-34px) translateY(-10px); }
+}
+
+/* Floating Translucent Pixel Game Cards over Full Ocean */
+.ocean-floating-card {
+  background: linear-gradient(
+    180deg,
+    hsla(213, 46%, 11%, 0.88),
+    hsla(214, 48%, 8%, 0.92)
+  );
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.panel {
+  background: hsla(212, 40%, 11%, 0.86);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.ocean-play-stage {
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop-only-badge {
+  display: inline-flex;
+}
+
+/* Compact Mobile Diver Strip (shown <= 980px when left ocean lane collapses) */
+.mobile-diver-strip {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .viewport-depth-ruler,
+  .viewport-diver-anchor,
+  .desktop-only-badge {
+    display: none;
+  }
+
+  .mobile-diver-strip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    margin-bottom: 12px;
+    border-radius: var(--radius-md);
+    background: hsla(213, 48%, 9%, 0.78);
+    border: 1.5px solid hsla(172, 72%, 44%, 0.3);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+
+  .mobile-diver-sprite {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .mobile-diver-meta {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .mobile-diver-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .trivia-notes-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .mobile-trivia-sub {
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whale-glide,
+  .floating-music-note,
+  .px-sparkle {
+    animation: none !important;
+  }
+}

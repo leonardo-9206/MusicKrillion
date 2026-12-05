@@ -1,9 +1,14 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import type {
   CatalogStatsResponse,
+  RarityTierId,
   StartGameRequest,
   StartGameResponse,
 } from '@musickrillion/shared';
+import {
+  FullOceanBackdrop,
+  type OceanBackdropMode,
+} from './components/FullOceanBackdrop';
 import { Header } from './components/Header';
 import { HowToPlayModal } from './components/HowToPlayModal';
 import { StatsModal } from './components/StatsModal';
@@ -44,6 +49,11 @@ export function App() {
   const [krillionRecords, setKrillionRecords] = useState<KrillionRoundRecord[]>([]);
   const [triviaRecords, setTriviaRecords] = useState<TriviaRoundRecord[]>([]);
 
+  // Shared live ocean depth & celebration state driving FullOceanBackdrop
+  const [oceanDepth, setOceanDepth] = useState(0);
+  const [oceanLastTier, setOceanLastTier] = useState<RarityTierId | null>(null);
+  const [oceanCelebrateKey, setOceanCelebrateKey] = useState(0);
+
   const [loadingGame, setLoadingGame] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -70,6 +80,21 @@ export function App() {
     setPlayerStats(selectDivingBuddy(buddy));
   };
 
+  const handleDiveProgress = useCallback(
+    (depthMeters: number, tier: RarityTierId | null, celebrate: boolean) => {
+      setOceanDepth(depthMeters);
+      setOceanLastTier(tier);
+      if (celebrate) {
+        setOceanCelebrateKey((k) => k + 1);
+      }
+    },
+    []
+  );
+
+  const handleTriviaCelebrate = useCallback(() => {
+    setOceanCelebrateKey((k) => k + 1);
+  }, []);
+
   const handleStartGame = async (req: StartGameRequest) => {
     setLoadingGame(true);
     setErrorMessage(null);
@@ -80,6 +105,8 @@ export function App() {
       setSession(res);
       setKrillionRecords([]);
       setTriviaRecords([]);
+      setOceanDepth(0);
+      setOceanLastTier(null);
       setScreen('playing');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err: any) {
@@ -94,6 +121,7 @@ export function App() {
     if (session) {
       const score = records.reduce((s, r) => s + r.result.points, 0);
       const depthMeters = records.reduce((s, r) => s + r.result.depthMeters, 0);
+      setOceanDepth(depthMeters);
       const krillionTierHits = records.filter(
         (r) => r.result.tier === 'one_in_a_krillion'
       ).length;
@@ -142,63 +170,91 @@ export function App() {
   const handleGoHome = () => {
     setScreen('home');
     setSession(null);
+    setOceanDepth(0);
+    setOceanLastTier(null);
     setErrorMessage(null);
   };
 
-  const isWideKrillionStage = screen === 'playing' && session?.mode === 'krillion';
+  const oceanMode: OceanBackdropMode =
+    screen === 'home'
+      ? 'home'
+      : screen === 'results'
+        ? 'results'
+        : session?.mode === 'trivia'
+          ? 'trivia'
+          : 'krillion';
+
+  const isPlayingGame = screen === 'playing' && Boolean(session);
 
   return (
-    <div className={`app-shell ${isWideKrillionStage ? 'is-wide-stage' : ''}`}>
-      <Header
-        inGame={screen !== 'home'}
-        sfxEnabled={sfxOn}
-        onToggleSfx={handleToggleSfx}
-        onGoHome={handleGoHome}
-        onOpenStats={() => setShowStatsModal(true)}
-        onOpenHelp={() => setShowHelpModal(true)}
+    <>
+      <FullOceanBackdrop
+        mode={oceanMode}
+        depthMeters={oceanDepth}
+        maxDepthMeters={session ? session.maxPoints * 10 : 7000}
+        selectedBuddy={playerStats.selectedBuddy}
+        lastTier={oceanLastTier}
+        celebrateKey={oceanCelebrateKey}
       />
 
-      {screen === 'home' && (
-        <HomeView
-          stats={catalogStats}
-          loadingGame={loadingGame}
-          errorMessage={errorMessage}
-          onStartGame={(req) => void handleStartGame(req)}
-        />
-      )}
-
-      {screen === 'playing' && session && session.mode === 'krillion' && (
-        <KrillionGameView
-          session={session}
-          selectedBuddy={playerStats.selectedBuddy}
-          onFinish={handleFinishKrillion}
-        />
-      )}
-
-      {screen === 'playing' && session && session.mode === 'trivia' && (
-        <TriviaGameView session={session} onFinish={handleFinishTrivia} />
-      )}
-
-      {screen === 'results' && session && (
-        <ResultsView
-          session={session}
-          krillionRecords={session.mode === 'krillion' ? krillionRecords : undefined}
-          triviaRecords={session.mode === 'trivia' ? triviaRecords : undefined}
-          onPlayAgain={handlePlayAgain}
+      <div className={`app-shell ${isPlayingGame ? 'is-ocean-stage' : ''}`}>
+        <Header
+          inGame={screen !== 'home'}
+          sfxEnabled={sfxOn}
+          onToggleSfx={handleToggleSfx}
           onGoHome={handleGoHome}
+          onOpenStats={() => setShowStatsModal(true)}
+          onOpenHelp={() => setShowHelpModal(true)}
         />
-      )}
 
-      {showStatsModal && (
-        <StatsModal
-          stats={playerStats}
-          onSelectBuddy={handleSelectBuddy}
-          onClose={() => setShowStatsModal(false)}
-        />
-      )}
+        {screen === 'home' && (
+          <HomeView
+            stats={catalogStats}
+            loadingGame={loadingGame}
+            errorMessage={errorMessage}
+            onStartGame={(req) => void handleStartGame(req)}
+          />
+        )}
 
-      {showHelpModal && <HowToPlayModal onClose={() => setShowHelpModal(false)} />}
-    </div>
+        {screen === 'playing' && session && session.mode === 'krillion' && (
+          <KrillionGameView
+            session={session}
+            selectedBuddy={playerStats.selectedBuddy}
+            onDiveProgress={handleDiveProgress}
+            onFinish={handleFinishKrillion}
+          />
+        )}
+
+        {screen === 'playing' && session && session.mode === 'trivia' && (
+          <TriviaGameView
+            session={session}
+            selectedBuddy={playerStats.selectedBuddy}
+            onCelebrate={handleTriviaCelebrate}
+            onFinish={handleFinishTrivia}
+          />
+        )}
+
+        {screen === 'results' && session && (
+          <ResultsView
+            session={session}
+            krillionRecords={session.mode === 'krillion' ? krillionRecords : undefined}
+            triviaRecords={session.mode === 'trivia' ? triviaRecords : undefined}
+            onPlayAgain={handlePlayAgain}
+            onGoHome={handleGoHome}
+          />
+        )}
+
+        {showStatsModal && (
+          <StatsModal
+            stats={playerStats}
+            onSelectBuddy={handleSelectBuddy}
+            onClose={() => setShowStatsModal(false)}
+          />
+        )}
+
+        {showHelpModal && <HowToPlayModal onClose={() => setShowHelpModal(false)} />}
+      </div>
+    </>
   );
 }
 

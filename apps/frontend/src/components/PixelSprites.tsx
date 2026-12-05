@@ -300,3 +300,105 @@ export function PixelVinylDiscSprite({ size = 56, className, ...rest }: SpritePr
     </svg>
   );
 }
+
+export function PixelWhaleSprite({ size = 120, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.5)}
+      viewBox="0 0 32 16"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Tail flukes */}
+      <rect x="0" y="3" width="3" height="2" fill="#0f4c5c" />
+      <rect x="2" y="5" width="3" height="2" fill="#0f4c5c" />
+      <rect x="0" y="9" width="3" height="2" fill="#0f4c5c" />
+      <rect x="2" y="7" width="3" height="2" fill="#155e75" />
+      {/* Body */}
+      <rect x="5" y="5" width="6" height="5" fill="#155e75" />
+      <rect x="10" y="3" width="16" height="9" fill="#155e75" />
+      <rect x="13" y="2" width="11" height="2" fill="#0e7490" />
+      <rect x="26" y="4" width="4" height="7" fill="#155e75" />
+      <rect x="29" y="5" width="2" height="5" fill="#155e75" />
+      {/* Bioluminescent belly & stripes */}
+      <rect x="12" y="10" width="15" height="2" fill="#2dd4bf" opacity="0.5" />
+      <rect x="16" y="12" width="9" height="1" fill="#5eead4" opacity="0.4" />
+      <rect x="16" y="5" width="2" height="1" fill="#5eead4" opacity="0.55" />
+      <rect x="20" y="6" width="2" height="1" fill="#5eead4" opacity="0.55" />
+      {/* Fin & eye */}
+      <rect x="18" y="11" width="4" height="3" fill="#0f4c5c" />
+      <rect x="27" y="7" width="1" height="1" fill="#fef08a" />
+    </svg>
+  );
+}
+
+export function PixelAnglerfishSprite({ size = 68, className, ...rest }: SpriteProps) {
+  return (
+    <svg
+      width={size}
+      height={Math.round(size * 0.8)}
+      viewBox="0 0 22 18"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      {/* Glowing angler rod & amber lantern */}
+      <rect x="13" y="2" width="2" height="3" fill="#38bdf8" />
+      <rect x="15" y="1" width="4" height="1" fill="#38bdf8" />
+      <rect x="18" y="2" width="1" height="3" fill="#38bdf8" />
+      <rect x="17" y="4" width="3" height="3" fill="#fbbf24" opacity="0.45" />
+      <rect x="18" y="5" width="2" height="2" fill="#fef08a" />
+      {/* Tail & dorsal fin */}
+      <rect x="1" y="7" width="3" height="5" fill="#0c2d42" />
+      <rect x="0" y="6" width="2" height="2" fill="#145369" />
+      <rect x="0" y="11" width="2" height="2" fill="#145369" />
+      {/* Chubby abyssal body */}
+      <rect x="4" y="5" width="11" height="9" fill="#0e384e" />
+      <rect x="6" y="4" width="8" height="11" fill="#134e6f" />
+      <rect x="14" y="6" width="3" height="7" fill="#134e6f" />
+      {/* Glowing eye & cute pixel teeth */}
+      <rect x="13" y="7" width="2" height="2" fill="#2dd4bf" />
+      <rect x="14" y="7" width="1" height="1" fill="#091624" />
+      <rect x="12" y="12" width="5" height="2" fill="#081b2a" />
+      <rect x="13" y="11" width="1" height="2" fill="#fef3c7" />
+      <rect x="15" y="11" width="1" height="2" fill="#fef3c7" />
+    </svg>
+  );
+}
+
+export function PixelMusicNoteSprite({
+  size = 20,
+  variant = 'teal',
+  className,
+  ...rest
+}: SpriteProps & { variant?: 'teal' | 'amber' }) {
+  const color = variant === 'teal' ? '#2dd4bf' : '#fbbf24';
+  const hi = variant === 'teal' ? '#99f6e4' : '#fef08a';
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 12 12"
+      fill="none"
+      shapeRendering="crispEdges"
+      className={className}
+      aria-hidden="true"
+      {...rest}
+    >
+      <rect x="5" y="1" width="6" height="2" fill={color} />
+      <rect x="5" y="1" width="2" height="1" fill={hi} />
+      <rect x="5" y="3" width="1" height="6" fill={color} />
+      <rect x="10" y="3" width="1" height="5" fill={color} />
+      <rect x="2" y="8" width="4" height="3" fill={color} />
+      <rect x="3" y="8" width="1" height="1" fill={hi} />
+      <rect x="7" y="7" width="4" height="3" fill={color} />
+      <rect x="8" y="7" width="1" height="1" fill={hi} />
+    </svg>
+  );
+}
