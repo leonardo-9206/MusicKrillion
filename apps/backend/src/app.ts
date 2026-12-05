@@ -2,9 +2,7 @@ import cors from 'cors';
 import express, { type Express } from 'express';
 import { createV1Router } from './routes/v1.js';
 
-export function createApp(): Express {
-  const app = express();
-
+export function configureApp(app: Express): Express {
   app.use(cors());
   app.use(express.json({ limit: '1mb' }));
 
@@ -15,4 +13,8 @@ export function createApp(): Express {
   });
 
   return app;
+}
+
+export function createApp(): Express {
+  return configureApp(express());
 }

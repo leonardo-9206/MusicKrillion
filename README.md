@@ -20,8 +20,7 @@ MusicKrillion/
 ├── packages/
 │   └── shared/          # Tipos TypeScript y constantes compartidas entre Front y Back
 ├── scripts/             # Pipeline ETL para curar los .txt y enriquecer el catálogo vía Deezer
-├── api/                 # Entrypoint serverless para Vercel (/api/index.ts)
-└── vercel.json          # Configuración lista para despliegue en Vercel
+└── vercel.json          # Configuración multi-servicio (Vercel Services: Express + Vite)
 ```
 
 ## 🚀 Desarrollo local
@@ -53,5 +52,5 @@ pnpm catalog:enrich    # Re-enriquece catalog.json desde la API pública de Deez
 ## ☁️ Despliegue en Vercel
 
 1. Entra a [vercel.com](https://vercel.com) e importa el repositorio `leonardo-9206/MusicKrillion`.
-2. Vercel detectará automáticamente `vercel.json` (frontend SPA en `apps/frontend/dist` + API serverless en `api/index.ts`).
+2. Vercel detectará automáticamente la configuración multi-servicio de `vercel.json` (`frontend` con Vite + `backend` con Express en el mismo dominio).
 3. No necesitas variables de entorno obligatorias ni base de datos externa para empezar a jugar.
